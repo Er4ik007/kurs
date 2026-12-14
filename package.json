@@ -1,0 +1,16 @@
+{
+  "name": "volt-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Учебный проект: статический сайт интернет-магазина аудио- и видеотехники VOLT",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "build:pages": "node tools/inline.mjs",
+    "sync-data": "node tools/sync-data.mjs",
+    "validate": "node tools/validate.mjs",
+    "serve": "node tools/serve.mjs",
+    "check": "node --check js/app.js && node --check js/cart.js && node --check js/catalog.js && node --check js/data.js && node --check js/forms.js && node --check js/home.js && node --check js/product.js && node --check js/ui.js && node tools/validate.mjs"
+  },
+  "keywords": ["html", "css", "javascript", "xml", "svg", "dom", "coursework"],
+  "license": "MIT"
+}

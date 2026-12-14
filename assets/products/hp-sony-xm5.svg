@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Беспроводные накладные наушники Sony WH-1000XM5">
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#464e5e"/><stop offset=".5" stop-color="#262b35"/><stop offset="1" stop-color="#12151b"/>
+    </linearGradient>
+    <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f3541"/><stop offset="1" stop-color="#0e1015"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#525a6b"/><stop offset="1" stop-color="#191d25"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#c8ff3d" stop-opacity=".18"/><stop offset="1" stop-color="#c8ff3d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="402" rx="210" ry="26" fill="url(#sh)"/>
+  <ellipse cx="300" cy="250" rx="230" ry="170" fill="url(#glow)"/>
+  <path d="M182 268V212a118 118 0 0 1 236 0v56" fill="none" stroke="url(#band)" stroke-width="34" stroke-linecap="round"/>
+  <path d="M182 268V212a118 118 0 0 1 236 0v56" fill="none" stroke="#ffffff" stroke-opacity=".1" stroke-width="4" stroke-linecap="round"/>
+  <rect x="118" y="240" width="98" height="158" rx="47" fill="url(#shell)"/>
+  <rect x="384" y="240" width="98" height="158" rx="47" fill="url(#shell)"/>
+  <rect x="130" y="252" width="74" height="134" rx="37" fill="url(#pad)"/>
+  <rect x="396" y="252" width="74" height="134" rx="37" fill="url(#pad)"/>
+  <circle cx="167" cy="318" r="27" fill="none" stroke="#4c5470" stroke-width="3"/>
+  <circle cx="167" cy="318" r="9" fill="#c9a273"/>
+  <circle cx="433" cy="318" r="27" fill="none" stroke="#4c5470" stroke-width="3"/>
+  <circle cx="433" cy="318" r="9" fill="#c9a273"/>
+  <circle cx="147" cy="300" r="4" fill="#c8ff3d" opacity=".85"/>
+  <circle cx="147" cy="336" r="4" fill="#c8ff3d" opacity=".35"/>
+  <path d="M118 320h-10M492 320h-10" stroke="#4c5470" stroke-width="3" stroke-linecap="round"/>
+  <rect x="262" y="96" width="76" height="10" rx="5" fill="#0f1217" opacity=".8"/>
+</svg>

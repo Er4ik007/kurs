@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Саундбар JBL Bar 500 с беспроводным сабвуфером">
+  <defs>
+    <linearGradient id="sub" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2c313b"/><stop offset=".6" stop-color="#1a1e26"/><stop offset="1" stop-color="#0e1116"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#333945"/><stop offset=".55" stop-color="#20242d"/><stop offset="1" stop-color="#101319"/>
+    </linearGradient>
+    <pattern id="grille" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1" fill="#ffffff" opacity=".14"/>
+    </pattern>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="398" rx="240" ry="26" fill="url(#sh)"/>
+  <rect x="424" y="118" width="126" height="216" rx="14" fill="url(#sub)"/>
+  <circle cx="487" cy="240" r="40" fill="#0b0d11"/>
+  <circle cx="487" cy="240" r="40" fill="none" stroke="#3b424f" stroke-width="2"/>
+  <circle cx="487" cy="240" r="26" fill="#151a21" stroke="#2b323d"/>
+  <circle cx="487" cy="170" r="12" fill="#0b0d11" stroke="#2b323d"/>
+  <rect x="440" y="140" width="94" height="30" rx="4" fill="#0d1015" opacity=".7"/>
+  <rect x="60" y="290" width="420" height="76" rx="12" fill="url(#bar)"/>
+  <rect x="76" y="304" width="388" height="48" rx="8" fill="#0b0d11"/>
+  <rect x="76" y="304" width="388" height="48" rx="8" fill="url(#grille)"/>
+  <g fill="#0b0d11">
+    <circle cx="112" cy="328" r="17"/><circle cx="162" cy="328" r="17"/><circle cx="212" cy="328" r="17"/>
+    <circle cx="388" cy="328" r="17"/><circle cx="438" cy="328" r="17"/>
+  </g>
+  <g fill="none" stroke="#3b424f" stroke-width="1.6">
+    <circle cx="112" cy="328" r="17"/><circle cx="162" cy="328" r="17"/><circle cx="212" cy="328" r="17"/>
+    <circle cx="388" cy="328" r="17"/><circle cx="438" cy="328" r="17"/>
+  </g>
+  <text x="300" y="334" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#8b95a5">JBL</text>
+  <circle cx="60" cy="328" r="4" fill="#c8ff3d"/>
+  <rect x="250" y="278" width="40" height="6" rx="3" fill="#c8ff3d" opacity=".5"/>
+</svg>

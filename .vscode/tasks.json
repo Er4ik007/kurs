@@ -1,0 +1,53 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Запустить сайт (localhost:8123)",
+      "detail": "Статический сервер на Node.js без зависимостей",
+      "type": "shell",
+      "command": "node tools/serve.mjs",
+      "isBackground": true,
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "problemMatcher": {
+        "owner": "volt-server",
+        "pattern": {
+          "regexp": "^$"
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "VOLT — локальный сервер запущен",
+          "endsPattern": "Остановить: Ctrl\\+C"
+        }
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Пересобрать шапку и подвал",
+      "detail": "Переносит header/footer/скрипты из index.html на остальные страницы",
+      "type": "shell",
+      "command": "node tools/inline.mjs",
+      "problemMatcher": []
+    },
+    {
+      "label": "Обновить резервную копию данных",
+      "detail": "Пересобирает data/fallback-catalog.js после правок products.xml",
+      "type": "shell",
+      "command": "node tools/sync-data.mjs",
+      "problemMatcher": []
+    },
+    {
+      "label": "Проверить проект",
+      "detail": "Синтаксис JS + валидация HTML/CSS/XML",
+      "type": "shell",
+      "command": "npm run check",
+      "problemMatcher": []
+    }
+  ]
+}

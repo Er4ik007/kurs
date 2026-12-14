@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Проектор Epson EH-TW6250, белый корпус с объективом">
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f6f9"/><stop offset=".55" stop-color="#d3d8e0"/><stop offset="1" stop-color="#9aa2ae"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a3b4a"/><stop offset=".5" stop-color="#0d1620"/><stop offset="1" stop-color="#05080c"/>
+    </linearGradient>
+    <radialGradient id="beam" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#c8ff3d" stop-opacity=".22"/><stop offset="1" stop-color="#c8ff3d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="368" rx="220" ry="24" fill="url(#sh)"/>
+  <ellipse cx="300" cy="250" rx="230" ry="140" fill="url(#beam)"/>
+  <path d="M120 236a180 90 0 0 1 360 0v58H120z" fill="url(#shell)"/>
+  <rect x="120" y="236" width="360" height="112" rx="18" fill="url(#shell)"/>
+  <ellipse cx="300" cy="236" rx="180" ry="26" fill="#eef1f5"/>
+  <circle cx="196" cy="278" r="46" fill="url(#lens)"/>
+  <circle cx="196" cy="278" r="46" fill="none" stroke="#6b7482" stroke-width="3"/>
+  <circle cx="196" cy="278" r="32" fill="none" stroke="#3f4c5c" stroke-width="1.5"/>
+  <circle cx="182" cy="264" r="12" fill="#ffffff" opacity=".18"/>
+  <g fill="#7d8694" opacity=".85">
+    <rect x="288" y="266" width="150" height="5" rx="2.5"/>
+    <rect x="288" y="280" width="150" height="5" rx="2.5"/>
+    <rect x="288" y="294" width="150" height="5" rx="2.5"/>
+    <rect x="288" y="308" width="150" height="5" rx="2.5"/>
+  </g>
+  <circle cx="300" cy="336" r="4" fill="#4fd8c8"/>
+  <rect x="140" y="348" width="22" height="8" rx="3" fill="#2a2f38"/>
+  <rect x="438" y="348" width="22" height="8" rx="3" fill="#2a2f38"/>
+  <text x="300" y="380" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" letter-spacing="4" fill="#6f7888">4K PRO-UHD</text>
+</svg>

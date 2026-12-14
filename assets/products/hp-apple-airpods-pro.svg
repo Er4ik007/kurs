@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="TWS-наушники Apple AirPods Pro в зарядном кейсе">
+  <defs>
+    <linearGradient id="white" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f8fb"/><stop offset=".6" stop-color="#d6dbe3"/><stop offset="1" stop-color="#a9b1bd"/>
+    </linearGradient>
+    <linearGradient id="case" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef1f5"/><stop offset=".75" stop-color="#c3cad4"/><stop offset="1" stop-color="#9aa2af"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#4fd8c8" stop-opacity=".16"/><stop offset="1" stop-color="#4fd8c8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="404" rx="180" ry="22" fill="url(#sh)"/>
+  <ellipse cx="300" cy="250" rx="210" ry="160" fill="url(#glow)"/>
+  <g transform="rotate(-14 215 175)">
+    <path d="M196 118c22-6 44 8 48 32l8 54c2 16-6 30-20 34l-24 7-34-104z" fill="url(#white)"/>
+    <path d="M226 242l-8 58c-2 14 6 24 18 24s20-10 18-24l-6-58" fill="url(#white)"/>
+    <ellipse cx="222" cy="150" rx="16" ry="12" fill="#5c6573"/>
+    <ellipse cx="222" cy="150" rx="9" ry="6" fill="#2b313a"/>
+  </g>
+  <g transform="rotate(14 385 175)">
+    <path d="M404 118c-22-6-44 8-48 32l-8 54c-2 16 6 30 20 34l24 7 34-104z" fill="url(#white)"/>
+    <path d="M374 242l8 58c2 14-6 24-18 24s-20-10-18-24l6-58" fill="url(#white)"/>
+    <ellipse cx="378" cy="150" rx="16" ry="12" fill="#5c6573"/>
+    <ellipse cx="378" cy="150" rx="9" ry="6" fill="#2b313a"/>
+  </g>
+  <rect x="188" y="300" width="224" height="96" rx="34" fill="url(#case)"/>
+  <path d="M188 330h224" stroke="#8e97a4" stroke-opacity=".55" stroke-width="2"/>
+  <circle cx="300" cy="382" r="5" fill="#8e97a4"/>
+  <circle cx="300" cy="296" r="3" fill="#57c785"/>
+  <rect x="188" y="300" width="224" height="96" rx="34" fill="none" stroke="#ffffff" stroke-opacity=".35"/>
+</svg>

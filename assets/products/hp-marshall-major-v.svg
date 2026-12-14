@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Накладные наушники Marshall Major V, чёрные с латунными деталями">
+  <defs>
+    <linearGradient id="leather" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a3a3c"/><stop offset=".5" stop-color="#1f1f21"/><stop offset="1" stop-color="#121213"/>
+    </linearGradient>
+    <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2b2d"/><stop offset="1" stop-color="#0c0c0d"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0d090"/><stop offset=".5" stop-color="#c9a35a"/><stop offset="1" stop-color="#8a6a30"/>
+    </linearGradient>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="402" rx="200" ry="24" fill="url(#sh)"/>
+  <path d="M184 270V214a116 116 0 0 1 232 0v56" fill="none" stroke="url(#leather)" stroke-width="30" stroke-linecap="round"/>
+  <path d="M184 270V214a116 116 0 0 1 232 0v56" fill="none" stroke="#ffffff" stroke-opacity=".06" stroke-width="6" stroke-linecap="round"/>
+  <rect x="120" y="240" width="96" height="152" rx="34" fill="url(#leather)"/>
+  <rect x="384" y="240" width="96" height="152" rx="34" fill="url(#leather)"/>
+  <rect x="132" y="252" width="72" height="128" rx="28" fill="url(#pad)"/>
+  <rect x="396" y="252" width="72" height="128" rx="28" fill="url(#pad)"/>
+  <circle cx="168" cy="314" r="30" fill="#0d0d0f"/>
+  <circle cx="168" cy="314" r="30" fill="none" stroke="url(#brass)" stroke-width="2.4"/>
+  <text x="168" y="325" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="url(#brass)">M</text>
+  <circle cx="432" cy="314" r="30" fill="#0d0d0f"/>
+  <circle cx="432" cy="314" r="30" fill="none" stroke="url(#brass)" stroke-width="2.4"/>
+  <rect x="150" y="246" width="24" height="126" rx="12" fill="url(#brass)" opacity=".55"/>
+  <rect x="402" y="246" width="24" height="126" rx="12" fill="url(#brass)" opacity=".35"/>
+  <circle cx="120" cy="330" r="4" fill="url(#brass)"/>
+  <path d="M290 300h20" stroke="url(#brass)" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+</svg>

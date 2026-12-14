@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Открытые проводные наушники Sennheiser HD 599">
+  <defs>
+    <linearGradient id="ivory" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#efe9da"/><stop offset=".6" stop-color="#d7cfbd"/><stop offset="1" stop-color="#a99f8b"/>
+    </linearGradient>
+    <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3f48"/><stop offset="1" stop-color="#15181d"/>
+    </linearGradient>
+    <linearGradient id="velour" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a4f59"/><stop offset="1" stop-color="#22262d"/>
+    </linearGradient>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".5"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="406" rx="200" ry="22" fill="url(#sh)"/>
+  <path d="M180 268V214a120 120 0 0 1 240 0v54" fill="none" stroke="url(#ivory)" stroke-width="30" stroke-linecap="round"/>
+  <path d="M180 268V214a120 120 0 0 1 240 0v54" fill="none" stroke="#15181d" stroke-width="18" stroke-linecap="round"/>
+  <path d="M196 262V218a104 104 0 0 1 208 0v44" fill="none" stroke="#0f1216" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+  <rect x="122" y="238" width="100" height="160" rx="48" fill="url(#ivory)"/>
+  <rect x="378" y="238" width="100" height="160" rx="48" fill="url(#ivory)"/>
+  <rect x="136" y="252" width="72" height="132" rx="34" fill="url(#velour)"/>
+  <rect x="392" y="252" width="72" height="132" rx="34" fill="url(#velour)"/>
+  <circle cx="172" cy="318" r="26" fill="#101318"/>
+  <circle cx="172" cy="318" r="26" fill="none" stroke="#7c7f88" stroke-width="1.4"/>
+  <g fill="#5b5f69" opacity=".8">
+    <circle cx="162" cy="308" r="2"/><circle cx="172" cy="308" r="2"/><circle cx="182" cy="308" r="2"/>
+    <circle cx="162" cy="318" r="2"/><circle cx="172" cy="318" r="2"/><circle cx="182" cy="318" r="2"/>
+    <circle cx="162" cy="328" r="2"/><circle cx="172" cy="328" r="2"/><circle cx="182" cy="328" r="2"/>
+  </g>
+  <circle cx="428" cy="318" r="26" fill="#101318"/>
+  <circle cx="428" cy="318" r="26" fill="none" stroke="#7c7f88" stroke-width="1.4"/>
+  <g fill="#5b5f69" opacity=".8">
+    <circle cx="418" cy="308" r="2"/><circle cx="428" cy="308" r="2"/><circle cx="438" cy="308" r="2"/>
+    <circle cx="418" cy="318" r="2"/><circle cx="428" cy="318" r="2"/><circle cx="438" cy="318" r="2"/>
+    <circle cx="418" cy="328" r="2"/><circle cx="428" cy="328" r="2"/><circle cx="438" cy="328" r="2"/>
+  </g>
+  <path d="M122 330c-20 10-30 40-24 64" stroke="#22262d" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <circle cx="100" cy="394" r="6" fill="#3f4650"/>
+</svg>

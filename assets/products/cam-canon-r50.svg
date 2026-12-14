@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Беззеркальная камера Canon EOS R50 с объективом">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#33373f"/><stop offset=".5" stop-color="#1d2026"/><stop offset="1" stop-color="#0e1013"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a4a5c"/><stop offset=".4" stop-color="#121c26"/><stop offset="1" stop-color="#05090d"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7fb6d8" stop-opacity=".55"/><stop offset=".5" stop-color="#2a5c78" stop-opacity=".35"/><stop offset="1" stop-color="#0b2230" stop-opacity=".2"/>
+    </linearGradient>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="378" rx="200" ry="22" fill="url(#sh)"/>
+  <rect x="300" y="150" width="170" height="140" rx="18" fill="url(#body)"/>
+  <rect x="240" y="136" width="86" height="46" rx="10" fill="url(#body)"/>
+  <rect x="256" y="120" width="54" height="20" rx="6" fill="#20242b"/>
+  <circle cx="408" cy="176" r="17" fill="#2b3039" stroke="#4b5360" stroke-width="2"/>
+  <path d="M300 176h34" stroke="#4b5360" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="268" cy="252" r="92" fill="url(#lens)"/>
+  <circle cx="268" cy="252" r="92" fill="none" stroke="#4a5563" stroke-width="4"/>
+  <circle cx="268" cy="252" r="74" fill="none" stroke="#39434f" stroke-width="2"/>
+  <circle cx="268" cy="252" r="58" fill="url(#glass)"/>
+  <circle cx="268" cy="252" r="58" fill="none" stroke="#5d7d92" stroke-width="1.2" opacity=".6"/>
+  <circle cx="246" cy="228" r="16" fill="#ffffff" opacity=".12"/>
+  <g stroke="#39434f" stroke-width="1.2" opacity=".7">
+    <path d="M268 194v-8M268 310v8M210 252h-8M326 252h8"/>
+  </g>
+  <rect x="404" y="214" width="58" height="76" rx="14" fill="#15181d"/>
+  <g stroke="#3c424d" stroke-width="1.2">
+    <path d="M418 228h30M418 240h30M418 252h30M418 264h30"/>
+  </g>
+  <circle cx="330" cy="272" r="4" fill="#c8ff3d"/>
+  <text x="414" y="286" font-family="Segoe UI, sans-serif" font-size="9" letter-spacing="2" fill="#6f7888">EOS R50</text>
+  <rect x="300" y="282" width="170" height="8" rx="4" fill="#0b0d10"/>
+</svg>

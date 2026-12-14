@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Интегральный усилитель Marantz PM6007, серебристый">
+  <defs>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dfe4eb"/><stop offset=".45" stop-color="#b9c0cb"/><stop offset="1" stop-color="#818a99"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d2028"/><stop offset="1" stop-color="#101216"/>
+    </linearGradient>
+    <linearGradient id="knob" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2f5f9"/><stop offset=".5" stop-color="#c3cad6"/><stop offset="1" stop-color="#7d8797"/>
+    </linearGradient>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".6"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="384" rx="250" ry="26" fill="url(#sh)"/>
+  <rect x="72" y="150" width="456" height="196" rx="8" fill="#15181e"/>
+  <rect x="64" y="168" width="472" height="170" rx="6" fill="url(#face)"/>
+  <rect x="64" y="168" width="472" height="22" rx="6" fill="#ffffff" opacity=".35"/>
+  <rect x="86" y="196" width="120" height="34" rx="4" fill="#1b1f26"/>
+  <text x="146" y="218" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" letter-spacing="3" fill="#c8ff3d">PM6007</text>
+  <circle cx="452" cy="232" r="42" fill="url(#knob)"/>
+  <circle cx="452" cy="232" r="30" fill="none" stroke="#6d7686" stroke-width="1.5"/>
+  <path d="M452 232 452 202" stroke="#4a515d" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#9aa3b1">
+    <circle cx="452" cy="184" r="2"/><circle cx="492" cy="212" r="2"/><circle cx="500" cy="252" r="2"/>
+  </g>
+  <circle cx="130" cy="290" r="22" fill="url(#knob)"/>
+  <circle cx="130" cy="290" r="9" fill="#8d95a4"/>
+  <circle cx="196" cy="290" r="9" fill="#2a2f38" stroke="#8d95a4" stroke-width="2"/>
+  <circle cx="232" cy="290" r="9" fill="#2a2f38" stroke="#8d95a4" stroke-width="2"/>
+  <rect x="268" y="278" width="132" height="24" rx="4" fill="#0f1217"/>
+  <text x="334" y="295" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#c8ff3d">48 kHz</text>
+  <rect x="64" y="338" width="472" height="4" fill="#0b0d10" opacity=".5"/>
+  <rect x="480" y="168" width="56" height="10" rx="5" fill="#0b0d10" opacity=".25"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Экшн-камера DJI Osmo Action 4 с двумя дисплеями">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#41474f"/><stop offset=".5" stop-color="#262b33"/><stop offset="1" stop-color="#111419"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d5568"/><stop offset=".5" stop-color="#101a22"/><stop offset="1" stop-color="#05080b"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#28323c"/><stop offset="1" stop-color="#0d141a"/>
+    </linearGradient>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="378" rx="190" ry="22" fill="url(#sh)"/>
+  <rect x="190" y="140" width="220" height="190" rx="30" fill="url(#body)"/>
+  <rect x="190" y="140" width="220" height="190" rx="30" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+  <circle cx="264" cy="228" r="44" fill="url(#lens)"/>
+  <circle cx="264" cy="228" r="44" fill="none" stroke="#76818f" stroke-width="3"/>
+  <circle cx="264" cy="228" r="30" fill="none" stroke="#40505f" stroke-width="1.4"/>
+  <circle cx="250" cy="212" r="10" fill="#ffffff" opacity=".15"/>
+  <circle cx="264" cy="228" r="7" fill="#05080b"/>
+  <rect x="324" y="190" width="62" height="72" rx="6" fill="url(#screen)"/>
+  <rect x="324" y="190" width="62" height="72" rx="6" fill="none" stroke="#4d5765"/>
+  <path d="M332 218h12l5-9 7 16 5-7h14" stroke="#c8ff3d" stroke-opacity=".85" stroke-width="1.5" fill="none"/>
+  <rect x="324" y="276" width="62" height="14" rx="4" fill="#15191f"/>
+  <text x="300" y="318" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="9" letter-spacing="2.5" fill="#8b95a5">OSMO ACTION</text>
+  <rect x="246" y="330" width="108" height="12" rx="4" fill="#15181e"/>
+  <path d="M262 342h-8v16h22v-16h-6M312 342h8v16h-22v-16h6" fill="none" stroke="#2a3038" stroke-width="4"/>
+</svg>

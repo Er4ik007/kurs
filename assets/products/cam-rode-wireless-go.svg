@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Беспроводная микрофонная система RØDE Wireless GO II: два передатчика и приёмник">
+  <defs>
+    <linearGradient id="case" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3f48"/><stop offset=".5" stop-color="#24282f"/><stop offset="1" stop-color="#111419"/>
+    </linearGradient>
+    <pattern id="grille" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="1" fill="#8b95a5" opacity=".5"/>
+    </pattern>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1116"/><stop offset="1" stop-color="#18232c"/>
+    </linearGradient>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="374" rx="210" ry="22" fill="url(#sh)"/>
+  <g>
+    <rect x="118" y="182" width="108" height="130" rx="20" fill="url(#case)"/>
+    <rect x="128" y="192" width="88" height="52" rx="8" fill="url(#grille)"/>
+    <circle cx="172" cy="290" r="7" fill="#c8ff3d" opacity=".9"/>
+    <rect x="150" y="312" width="44" height="10" rx="5" fill="#0b0d10"/>
+    <path d="M158 182v-14h28v14" stroke="#4a5260" stroke-width="5" fill="none"/>
+  </g>
+  <g>
+    <rect x="374" y="182" width="108" height="130" rx="20" fill="url(#case)"/>
+    <rect x="384" y="192" width="88" height="52" rx="8" fill="url(#grille)"/>
+    <circle cx="428" cy="290" r="7" fill="#c8ff3d" opacity=".9"/>
+    <rect x="406" y="312" width="44" height="10" rx="5" fill="#0b0d10"/>
+    <path d="M414 182v-14h28v14" stroke="#4a5260" stroke-width="5" fill="none"/>
+  </g>
+  <rect x="240" y="160" width="120" height="150" rx="22" fill="#0d1015"/>
+  <rect x="246" y="166" width="108" height="138" rx="18" fill="url(#case)"/>
+  <rect x="256" y="180" width="88" height="62" rx="6" fill="url(#screen)"/>
+  <text x="300" y="204" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#c8ff3d">-12 dB</text>
+  <text x="300" y="222" text-anchor="middle" font-family="Consolas, monospace" font-size="8" fill="#8b95a5">2 CH · 48k</text>
+  <g fill="#0b0d10">
+    <rect x="262" y="254" width="14" height="8" rx="2"/><rect x="284" y="254" width="14" height="8" rx="2"/>
+    <rect x="306" y="254" width="14" height="8" rx="2"/><rect x="328" y="254" width="14" height="8" rx="2"/>
+  </g>
+  <circle cx="300" cy="286" r="3" fill="#57c785"/>
+  <text x="300" y="330" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="8" letter-spacing="2" fill="#6f7888">RØDE</text>
+</svg>

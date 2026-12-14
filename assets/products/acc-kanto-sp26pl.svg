@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Пара настольных акустических стоек Kanto SP26PL высотой 26 сантиметров">
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5a6270"/><stop offset=".45" stop-color="#2f3540"/><stop offset="1" stop-color="#171b21"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4c5462"/><stop offset=".5" stop-color="#262b34"/><stop offset="1" stop-color="#12151a"/>
+    </linearGradient>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="388" rx="220" ry="22" fill="url(#sh)"/>
+  <g>
+    <ellipse cx="204" cy="368" rx="86" ry="17" fill="#0d1015"/>
+    <ellipse cx="204" cy="364" rx="80" ry="14" fill="url(#plate)"/>
+    <rect x="196" y="176" width="16" height="190" rx="6" fill="url(#steel)"/>
+    <rect x="150" y="160" width="108" height="14" rx="6" fill="url(#plate)"/>
+    <rect x="158" y="150" width="92" height="12" rx="5" fill="#1a1e24"/>
+    <circle cx="204" cy="330" r="4" fill="#c8ff3d" opacity=".6"/>
+  </g>
+  <g>
+    <ellipse cx="404" cy="368" rx="86" ry="17" fill="#0d1015"/>
+    <ellipse cx="404" cy="364" rx="80" ry="14" fill="url(#plate)"/>
+    <rect x="396" y="176" width="16" height="190" rx="6" fill="url(#steel)"/>
+    <rect x="350" y="160" width="108" height="14" rx="6" fill="url(#plate)"/>
+    <rect x="358" y="150" width="92" height="12" rx="5" fill="#1a1e24"/>
+    <circle cx="404" cy="330" r="4" fill="#c8ff3d" opacity=".6"/>
+  </g>
+  <path d="M300 250h120" stroke="#4a5260" stroke-width="1.4" stroke-dasharray="4 6" opacity=".6"/>
+  <text x="300" y="424" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="9" letter-spacing="3" fill="#4c5460">KANTO · 26–30 см</text>
+</svg>

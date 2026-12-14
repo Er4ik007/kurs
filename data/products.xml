@@ -1,0 +1,667 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ============================================================
+     VOLT — каталог товаров
+     Данные загружаются через fetch() и разбираются DOMParser (см. js/data.js).
+     Цены указаны в BYN и носят демонстрационный характер.
+     Путь к изображению берётся из <image src="…">: файл можно заменить на .jpg/.png/.webp,
+     менять код при этом не нужно. Показ изображений включается флагом в js/config.js.
+     ============================================================ -->
+<catalog updated="2026-11-25" currency="BYN">
+  <categories>
+    <category id="headphones" title="Наушники" icon="headphones">
+      <description>Накладные, TWS и студийные модели для музыки, работы и поездок.</description>
+    </category>
+    <category id="acoustics" title="Акустика" icon="speaker">
+      <description>Портативные колонки, саундбары и полочные системы для дома.</description>
+    </category>
+    <category id="hifi" title="Hi-Fi компоненты" icon="amp">
+      <description>Усилители, ЦАП, проигрыватели и стримеры для серьёзных систем.</description>
+    </category>
+    <category id="tv" title="ТВ и проекторы" icon="tv">
+      <description>OLED- и QLED-панели, лазерные телевизоры и проекторы 4K.</description>
+    </category>
+    <category id="cameras" title="Съёмка и звук" icon="camera">
+      <description>Экшн-камеры, беззеркальные камеры, микрофоны и рекордеры.</description>
+    </category>
+    <category id="accessories" title="Аксессуары" icon="cable">
+      <description>Кабели, стойки и крепления, без которых техника работает хуже.</description>
+    </category>
+  </categories>
+
+  <products>
+    <!-- ==================== Наушники ==================== -->
+    <product id="hp-sony-xm5" category="headphones" brand="Sony" badge="hit" price="1299" oldPrice="1499"
+             rating="4.9" reviews="214" stock="in" isNew="false">
+      <name>Sony WH-1000XM5</name>
+      <short>Беспроводные накладные наушники с лучшим в классе шумоподавлением и автономностью до 30 часов.</short>
+      <images>
+        <image src="assets/products/hp-sony-xm5.svg" alt="Наушники Sony WH-1000XM5, чёрные, вид спереди"/>
+      </images>
+      <description>Флагманская модель Sony с восемью микрофонами и процессором V1: шумоподавление подстраивается под посадку и окружающую обстановку. Мягкие амбушюры из синтетической кожи не давят при длительном ношении, а складная конструкция помещается в жёсткий чехол.</description>
+      <features>
+        <feature>Адаптивное шумоподавление с автоподстройкой под обстановку</feature>
+        <feature>Кодеки LDAC и AAC, поддержка Multipoint для двух устройств</feature>
+        <feature>Быстрая зарядка: 3 минуты дают 3 часа работы</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Тип" value="Накладные, закрытые"/>
+        <spec group="Основное" name="Драйверы" value="30 мм, динамические"/>
+        <spec group="Основное" name="Вес" value="250 г"/>
+        <spec group="Звук" name="Диапазон частот" value="4 Гц – 40 кГц"/>
+        <spec group="Звук" name="Шумоподавление" value="Активное, 8 микрофонов, процессор V1"/>
+        <spec group="Подключение" name="Bluetooth" value="5.2, LDAC, AAC, SBC, Multipoint"/>
+        <spec group="Питание" name="Автономность" value="до 30 ч с включённым шумоподавлением"/>
+        <spec group="Питание" name="Зарядка" value="USB-C, 3,5 ч от сети"/>
+        <spec group="Комплект" name="В комплекте" value="чехол, кабель USB-C, аудиокабель 3,5 мм"/>
+      </specs>
+      <reviews>
+        <review author="Андрей К." rating="5" date="2026-10-18">Шумоподавление в метро просто выключает окружающий мир. Сидят плотно, но не давят, за месяц ни разу не разрядились в дороге.</review>
+        <review author="Марина Л." rating="4" date="2026-09-30">Звук ровный, приложение удобное. Единственное — хотелось бы чехол поменьше, в рюкзаке занимает полкармана.</review>
+      </reviews>
+    </product>
+
+    <product id="hp-sony-ch720n" category="headphones" brand="Sony" badge="sale" price="399" oldPrice="469"
+             rating="4.7" reviews="148" stock="in" isNew="false">
+      <name>Sony WH-CH720N</name>
+      <short>Лёгкие накладные наушники с шумоподавлением и автономностью до 35 часов.</short>
+      <images>
+        <image src="assets/products/hp-sony-ch720n.svg" alt="Наушники Sony WH-CH720N, синие, вид спереди"/>
+      </images>
+      <description>Модель для повседневного использования: 192 грамма веса, мягкое оголовье и активное шумоподавление, которое можно отключить одним касанием. Подходит для звонков — микрофон с шумоподавлением чистого голоса.</description>
+      <features>
+        <feature>Вес 192 г — почти не ощущаются на голове</feature>
+        <feature>До 35 часов работы без подзарядки</feature>
+        <feature>Режим прозрачности и Multipoint</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Тип" value="Накладные, закрытые"/>
+        <spec group="Основное" name="Вес" value="192 г"/>
+        <spec group="Звук" name="Шумоподавление" value="Активное, режим прозрачности"/>
+        <spec group="Подключение" name="Bluetooth" value="5.2, AAC, SBC, Multipoint"/>
+        <spec group="Питание" name="Автономность" value="до 35 ч без АНП"/>
+        <spec group="Питание" name="Зарядка" value="USB-C, 10 мин — 4,5 ч"/>
+        <spec group="Комплект" name="В комплекте" value="кабель USB-C, аудиокабель 3,5 мм"/>
+      </specs>
+      <reviews>
+        <review author="Сергей П." rating="5" date="2026-11-02">За свои деньги отличный вариант для офиса: слышно коллег, когда нужно, и тишина, когда не нужно.</review>
+        <review author="Ольга В." rating="4" date="2026-10-11">Лёгкие, батарея держит неделю. Пластик простоват на ощупь, но к звуку претензий нет.</review>
+      </reviews>
+    </product>
+
+    <product id="hp-apple-airpods-pro" category="headphones" brand="Apple" badge="hit" price="899" oldPrice="999"
+             rating="4.8" reviews="312" stock="in" isNew="false">
+      <name>Apple AirPods Pro (2-го поколения, USB-C)</name>
+      <short>TWS-наушники с адаптивным шумоподавлением, пространственным звуком и кейсом USB-C.</short>
+      <images>
+        <image src="assets/products/hp-apple-airpods-pro.svg" alt="Наушники Apple AirPods Pro в зарядном кейсе"/>
+      </images>
+      <description>Компактные TWS-наушники с чипом H2: адаптивное шумоподавление вдвое эффективнее предыдущего поколения, а режим «Прозрачность» звучит естественно. Кейс с USB-C и динамиком для поиска, защита от пыли и воды IP54.</description>
+      <features>
+        <feature>Адаптивное шумоподавление и управление жестами на ножке</feature>
+        <feature>Пространственное аудио с отслеживанием головы</feature>
+        <feature>До 6 часов работы, до 30 часов с кейсом</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Тип" value="TWS, внутриканальные"/>
+        <spec group="Основное" name="Защита" value="IP54, наушники и кейс"/>
+        <spec group="Звук" name="Чип" value="Apple H2"/>
+        <spec group="Подключение" name="Bluetooth" value="5.3"/>
+        <spec group="Питание" name="Автономность" value="6 ч, до 30 ч с кейсом"/>
+        <spec group="Питание" name="Зарядка" value="USB-C, MagSafe, Qi"/>
+        <spec group="Комплект" name="В комплекте" value="кейс, 4 пары амбушюр, кабель USB-C"/>
+      </specs>
+      <reviews>
+        <review author="Дмитрий А." rating="5" date="2026-10-25">Прозрачность и шумодав переключаются мгновенно, в метро и на улице работают отлично. Кейс с USB-C — наконец-то.</review>
+        <review author="Ксения М." rating="4" date="2026-09-14">Звук хороший, но для спорта лучше брать с крючками — при резких движениях один наушник выпадал.</review>
+      </reviews>
+    </product>
+
+    <product id="hp-sennheiser-hd599" category="headphones" brand="Sennheiser" price="649"
+             rating="4.8" reviews="96" stock="in" isNew="false">
+      <name>Sennheiser HD 599</name>
+      <short>Открытые проводные наушники для дома и прослушивания в тишине.</short>
+      <images>
+        <image src="assets/products/hp-sennheiser-hd599.svg" alt="Наушники Sennheiser HD 599, чёрно-бежевые"/>
+      </images>
+      <description>Классические открытые наушники с широкой сценой и мягким, ненавязчивым звуком. Дышащие амбушюры из велюра и оголовье с двумя дугами делают их комфортными для многочасовых сессий.</description>
+      <features>
+        <feature>Открытая конструкция — широкая стереосцена</feature>
+        <feature>Велюровые амбушюры и съёмный кабель</feature>
+        <feature>Кабель 3 м в комплекте, адаптер 6,3 мм</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Тип" value="Накладные, открытые"/>
+        <spec group="Основное" name="Импеданс" value="50 Ом"/>
+        <spec group="Звук" name="Диапазон частот" value="12 Гц – 38,5 кГц"/>
+        <spec group="Звук" name="Чувствительность" value="106 дБ"/>
+        <spec group="Подключение" name="Кабель" value="3 м, съёмный, 3,5 мм"/>
+        <spec group="Комплект" name="В комплекте" value="кабель, адаптер 6,3 мм"/>
+      </specs>
+      <reviews>
+        <review author="Илья Р." rating="5" date="2026-08-19">Для джаза и классики — идеально. Сцена широкая, ничего не устаёт через три часа.</review>
+        <review author="Наталья С." rating="4" date="2026-07-28">Звук отличный, но открытые — окружающие слышат всё. Только для дома.</review>
+      </reviews>
+    </product>
+
+    <product id="hp-marshall-major-v" category="headphones" brand="Marshall" badge="new" price="449"
+             rating="4.6" reviews="71" stock="in" isNew="true">
+      <name>Marshall Major V</name>
+      <short>Накладные наушники в фирменном дизайне с автономностью до 100 часов.</short>
+      <images>
+        <image src="assets/products/hp-marshall-major-v.svg" alt="Наушники Marshall Major V, чёрные с золотыми деталями"/>
+      </images>
+      <description>Пятое поколение Major: узнаваемый чёрный корпус с текстурированным покрытием и латунными акцентами. До 100 часов работы, быстрое подключение и кнопка M для запуска эквалайзера в приложении.</description>
+      <features>
+        <feature>До 100 часов автономности</feature>
+        <feature>Складная конструкция и жёсткий кейс-чехол</feature>
+        <feature>Кнопка M и настройка эквалайзера в приложении</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Тип" value="Накладные, закрытые"/>
+        <spec group="Основное" name="Вес" value="186 г"/>
+        <spec group="Звук" name="Драйверы" value="40 мм"/>
+        <spec group="Подключение" name="Bluetooth" value="5.3, Multipoint"/>
+        <spec group="Питание" name="Автономность" value="до 100 ч"/>
+        <spec group="Питание" name="Зарядка" value="USB-C"/>
+        <spec group="Комплект" name="В комплекте" value="кабель USB-C, аудиокабель 3,5 мм"/>
+      </specs>
+      <reviews>
+        <review author="Артём Г." rating="5" date="2026-11-08">Дизайн и звук — то, за что их покупают. Батарея вообще не думает садиться.</review>
+        <review author="Полина Д." rating="4" date="2026-10-30">Сидят удобно, но шумоподавления нет — для метро не лучший выбор.</review>
+      </reviews>
+    </product>
+
+    <!-- ==================== Акустика ==================== -->
+    <product id="ac-jbl-charge5" category="acoustics" brand="JBL" badge="hit" price="459" oldPrice="519"
+             rating="4.7" reviews="203" stock="in" isNew="false">
+      <name>JBL Charge 5</name>
+      <short>Портативная колонка с мощным басом, защитой IP67 и функцией пауэрбанка.</short>
+      <images>
+        <image src="assets/products/ac-jbl-charge5.svg" alt="Портативная колонка JBL Charge 5, синяя"/>
+      </images>
+      <description>Колонка для улицы и поездок: 20 Вт суммарной мощности, пассивные радиаторы для баса и защита от пыли и воды по стандарту IP67. От аккумулятора можно зарядить телефон, а две колонки объединяются в стереопару.</description>
+      <features>
+        <feature>До 20 часов работы и зарядка внешних устройств</feature>
+        <feature>Защита IP67: пыль, вода, кратковременное погружение</feature>
+        <feature>Объединение нескольких колонок в стереопару</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Тип" value="Портативная, моно"/>
+        <spec group="Основное" name="Мощность" value="20 Вт"/>
+        <spec group="Звук" name="Диапазон частот" value="65 Гц – 20 кГц"/>
+        <spec group="Подключение" name="Bluetooth" value="5.1"/>
+        <spec group="Питание" name="Автономность" value="до 20 ч"/>
+        <spec group="Питание" name="Зарядка" value="USB-C, пауэрбанк"/>
+        <spec group="Комплект" name="В комплекте" value="кабель USB-C"/>
+      </specs>
+      <reviews>
+        <review author="Владислав Т." rating="5" date="2026-09-21">Брал на дачу — бас слышно на весь участок, воды не боится. За свои деньги лучшая.</review>
+        <review author="Елена Ф." rating="4" date="2026-08-07">Громкая и живучая, но весит прилично — в рюкзаке ощущается.</review>
+      </reviews>
+    </product>
+
+    <product id="ac-jbl-bar500" category="acoustics" brand="JBL" badge="sale" price="1299" oldPrice="1499"
+             rating="4.5" reviews="88" stock="in" isNew="false">
+      <name>JBL Bar 500</name>
+      <short>Саундбар 5.1 с беспроводным сабвуфером и поддержкой Dolby Atmos.</short>
+      <images>
+        <image src="assets/products/ac-jbl-bar500.svg" alt="Саундбар JBL Bar 500 с беспроводным сабвуфером"/>
+      </images>
+      <description>Система 5.1 для гостиной: саундбар с Dolby Atmos и беспроводной сабвуфер на 10 дюймов. HDMI eARC пропускает 4K HDR, а режим ночного просмотра убирает резкие перепады громкости.</description>
+      <features>
+        <feature>Dolby Atmos и 590 Вт суммарной мощности</feature>
+        <feature>Беспроводной сабвуфер 10 дюймов</feature>
+        <feature>HDMI eARC, оптический вход, USB</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Конфигурация" value="5.1, саундбар и сабвуфер"/>
+        <spec group="Основное" name="Мощность" value="590 Вт"/>
+        <spec group="Звук" name="Объёмный звук" value="Dolby Atmos"/>
+        <spec group="Подключение" name="Интерфейсы" value="HDMI eARC, оптический, USB, Bluetooth"/>
+        <spec group="Комплект" name="В комплекте" value="саундбар, сабвуфер, пульт, кабель HDMI"/>
+      </specs>
+      <reviews>
+        <review author="Максим Ю." rating="5" date="2026-10-03">Для фильмов отличная система: сабвуфер не гудит, диалоги разборчивые.</review>
+        <review author="Анна Б." rating="4" date="2026-09-12">Звук хороший, но приложение иногда теряет подключение к саундбару.</review>
+      </reviews>
+    </product>
+
+    <product id="ac-sonos-beam2" category="acoustics" brand="Sonos" price="1499"
+             rating="4.8" reviews="132" stock="in" isNew="false">
+      <name>Sonos Beam (Gen 2)</name>
+      <short>Компактный саундбар с Dolby Atmos и потоковой передачей по Wi-Fi.</short>
+      <images>
+        <image src="assets/products/ac-sonos-beam2.svg" alt="Саундбар Sonos Beam второго поколения, чёрный"/>
+      </images>
+      <description>Саундбар шириной 65 см под телевизор от 42 дюймов: Dolby Atmos, HDMI eARC и голосовые ассистенты. Работает как часть мультирум-системы Sonos, музыка передаётся по Wi-Fi без сжатия.</description>
+      <features>
+        <feature>Dolby Atmos и настройка звука через Trueplay</feature>
+        <feature>HDMI eARC, ИК-пульт, AirPlay 2</feature>
+        <feature>Объединение в мультирум с другими устройствами Sonos</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Тип" value="Саундбар, 3.0"/>
+        <spec group="Основное" name="Ширина" value="651 мм"/>
+        <spec group="Звук" name="Объёмный звук" value="Dolby Atmos"/>
+        <spec group="Подключение" name="Интерфейсы" value="HDMI eARC, Ethernet, Wi-Fi, AirPlay 2"/>
+        <spec group="Питание" name="Питание" value="сеть 220 В"/>
+        <spec group="Комплект" name="В комплекте" value="кабель HDMI, кабель питания, ИК-пульт"/>
+      </specs>
+      <reviews>
+        <review author="Григорий Н." rating="5" date="2026-09-05">Идеально для небольшой гостиной, Atmos слышно даже без тыловых колонок.</review>
+        <review author="Виктория Ч." rating="4" date="2026-08-22">Звук отличный, но приложение Sonos требует привыкания.</review>
+      </reviews>
+    </product>
+
+    <product id="ac-marshall-stanmore3" category="acoustics" brand="Marshall" badge="new" price="1599"
+             rating="4.9" reviews="64" stock="preorder" isNew="true">
+      <name>Marshall Stanmore III</name>
+      <short>Полочная Bluetooth-колонка в стиле гитарных усилителей, 80 Вт.</short>
+      <images>
+        <image src="assets/products/ac-marshall-stanmore3.svg" alt="Колонка Marshall Stanmore III, чёрная с золотыми ручками"/>
+      </images>
+      <description>Колонка с характером: корпус в виниловой текстуре, латунные ручки и звук с акцентом на низкие частоты. Bluetooth 5.2, HDMI для телевизора и аналоговый вход для винила.</description>
+      <features>
+        <feature>80 Вт мощности, два динамика и ВЧ-твитер</feature>
+        <feature>Bluetooth 5.2, HDMI ARC, AUX и RCA</feature>
+        <feature>Аналоговые регуляторы тембра</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Тип" value="Полочная, стерео"/>
+        <spec group="Основное" name="Мощность" value="80 Вт"/>
+        <spec group="Звук" name="Диапазон частот" value="45 Гц – 20 кГц"/>
+        <spec group="Подключение" name="Интерфейсы" value="Bluetooth 5.2, HDMI ARC, AUX, RCA"/>
+        <spec group="Комплект" name="В комплекте" value="кабель питания, аудиокабель"/>
+      </specs>
+      <reviews>
+        <review author="Роман А." rating="5" date="2026-11-05">Слушаю винил через неё — звучит плотно и без пластика, выглядит как мебель.</review>
+        <review author="Егор С." rating="5" date="2026-10-27">Бас глубокий, но не гудит. К ручкам привыкаешь за день.</review>
+      </reviews>
+    </product>
+
+    <!-- ==================== Hi-Fi ==================== -->
+    <product id="hifi-at-lp120" category="hifi" brand="Audio-Technica" price="1399"
+             rating="4.7" reviews="57" stock="in" isNew="false">
+      <name>Audio-Technica AT-LP120XUSB</name>
+      <short>Проигрыватель винила с прямым приводом и USB-выходом для оцифровки.</short>
+      <images>
+        <image src="assets/products/hifi-at-lp120.svg" alt="Проигрыватель винила Audio-Technica AT-LP120XUSB"/>
+      </images>
+      <description>Прямой привод и трёхскоростной мотор (33, 45, 78 об/мин) обеспечивают стабильную скорость без детонации. Встроенный фонокорректор и USB-выход позволяют подключить вертушку к компьютеру и записать пластинку.</description>
+      <features>
+        <feature>Прямой привод, три скорости</feature>
+        <feature>Встроенный фонокорректор и USB-выход</feature>
+        <feature>Картридж AT-VM95E и стробоскоп в комплекте</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Привод" value="Прямой"/>
+        <spec group="Основное" name="Скорости" value="33, 45, 78 об/мин"/>
+        <spec group="Звук" name="Картридж" value="AT-VM95E, MM"/>
+        <spec group="Подключение" name="Выходы" value="RCA, USB-B, фонокорректор"/>
+        <spec group="Комплект" name="В комплекте" value="картридж, кабель RCA, USB, мат"/>
+      </specs>
+      <reviews>
+        <review author="Павел И." rating="5" date="2026-09-18">Оцифровал всю коллекцию за выходные, скорость держит стабильно.</review>
+        <review author="Юлия О." rating="4" date="2026-08-30">Звук тёплый, но пылевая крышка не входит в комплект — пришлось докупать.</review>
+      </reviews>
+    </product>
+
+    <product id="hifi-marantz-pm6007" category="hifi" brand="Marantz" price="1899"
+             rating="4.9" reviews="41" stock="in" isNew="false">
+      <name>Marantz PM6007</name>
+      <short>Интегральный усилитель с ЦАПом и фонокорректором для полочной системы.</short>
+      <images>
+        <image src="assets/products/hifi-marantz-pm6007.svg" alt="Интегральный усилитель Marantz PM6007"/>
+      </images>
+      <description>Классический двухканальный усилитель: 2×45 Вт при 8 Ом, выход на сабвуфер и цифровой блок на AK4490. Мягкий аналоговый характер с запасом мощности для большинства полочных колонок.</description>
+      <features>
+        <feature>2×45 Вт (8 Ом), 2×60 Вт (4 Ом)</feature>
+        <feature>ЦАП AK4490 и оптический/коаксиальный вход</feature>
+        <feature>Фонокорректор MM для винила</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Тип" value="Интегральный, 2 канала"/>
+        <spec group="Основное" name="Мощность" value="2×45 Вт при 8 Ом"/>
+        <spec group="Звук" name="ЦАП" value="AK4490, 192 кГц / 24 бит"/>
+        <spec group="Подключение" name="Входы" value="RCA, оптический, коаксиальный, Phono MM"/>
+        <spec group="Подключение" name="Выходы" value="клеммы АС, сабвуфер, наушники"/>
+        <spec group="Комплект" name="В комплекте" value="пульт, кабель питания"/>
+      </specs>
+      <reviews>
+        <review author="Алексей В." rating="5" date="2026-07-15">С Delta Audio D2 играет мягко и чисто, фонокорректор встроенный — большой плюс.</review>
+      </reviews>
+    </product>
+
+    <product id="hifi-cambridge-dacmagic" category="hifi" brand="Cambridge Audio" price="1499"
+             rating="4.8" reviews="33" stock="in" isNew="false">
+      <name>Cambridge Audio DacMagic 200M</name>
+      <short>Настольный ЦАП с двойным чипом ESS и балансным выходом.</short>
+      <images>
+        <image src="assets/products/hifi-cambridge-dacmagic.svg" alt="ЦАП Cambridge Audio DacMagic 200M, серебристый"/>
+      </images>
+      <description>Два чипа ESS Sabre для каждого канала, поддержка PCM до 768 кГц и DSD512. Балансный выход XLR, блютус-приёмник и настольный корпус из фрезерованного алюминия.</description>
+      <features>
+        <feature>Двойной ЦАП ESS Sabre ES9028Q2M</feature>
+        <feature>Балансный выход XLR и небалансный RCA</feature>
+        <feature>USB, оптический, коаксиальный вход и Bluetooth</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Тип" value="Настольный ЦАП"/>
+        <spec group="Звук" name="Чипы" value="2 × ESS Sabre ES9028Q2M"/>
+        <spec group="Звук" name="Разрешение" value="до 768 кГц / 32 бит, DSD512"/>
+        <spec group="Подключение" name="Входы" value="USB, оптический, коаксиальный, Bluetooth"/>
+        <spec group="Подключение" name="Выходы" value="XLR, RCA, наушники 6,3 мм"/>
+        <spec group="Комплект" name="В комплекте" value="кабель USB, блок питания"/>
+      </specs>
+      <reviews>
+        <review author="Никита Л." rating="5" date="2026-10-09">Заметно чище встроенного ЦАПа в усилителе, наушниковый выход тоже достойный.</review>
+      </reviews>
+    </product>
+
+    <product id="hifi-bluesound-node" category="hifi" brand="Bluesound" price="1299"
+             rating="4.6" reviews="28" stock="out" isNew="false">
+      <name>Bluesound Node (2021)</name>
+      <short>Сетевой стример для старых систем: AirPlay 2, Tidal, Qobuz.</short>
+      <images>
+        <image src="assets/products/hifi-bluesound-node.svg" alt="Сетевой стример Bluesound Node, чёрный"/>
+      </images>
+      <description>Стример, который превращает любую стереосистему в сетевую: приложение BluOS, поддержка Tidal, Qobuz и локальных файлов, выход HDMI eARC. Небольшой корпус помещается на полке стойки.</description>
+      <features>
+        <feature>BluOS, AirPlay 2, Spotify Connect, Tidal, Qobuz</feature>
+        <feature>ЦАП ESS Sabre и аналоговые выходы RCA</feature>
+        <feature>HDMI eARC и управление по сети</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Тип" value="Сетевой стример"/>
+        <spec group="Звук" name="ЦАП" value="ESS Sabre, 192 кГц / 24 бит"/>
+        <spec group="Подключение" name="Интерфейсы" value="Wi-Fi, Ethernet, HDMI eARC, USB, RCA"/>
+        <spec group="Комплект" name="В комплекте" value="кабель питания, кабель RCA"/>
+      </specs>
+      <reviews>
+        <review author="Инна Д." rating="5" date="2026-06-21">Старый усилитель получил вторую жизнь, приложение стабильное.</review>
+        <review author="Денис Х." rating="4" date="2026-05-30">Звук хороший, но на старте пришлось обновлять прошивку минут двадцать.</review>
+      </reviews>
+    </product>
+
+    <!-- ==================== ТВ и проекторы ==================== -->
+    <product id="tv-lg-oled55c4" category="tv" brand="LG" badge="hit" price="3499" oldPrice="3899"
+             rating="4.9" reviews="176" stock="in" isNew="false">
+      <name>LG OLED55C4</name>
+      <short>55-дюймовый OLED-телевизор с процессором α9 и частотой 120 Гц.</short>
+      <images>
+        <image src="assets/products/tv-lg-oled55c4.svg" alt="OLED-телевизор LG OLED55C4 на подставке"/>
+      </images>
+      <description>OLED-панель с идеальным чёрным и углами обзора без искажений. Четыре входа HDMI 2.1 с поддержкой 4K/120 Гц и VRR — подходит для консолей нового поколения. webOS 24 с голосовым поиском.</description>
+      <features>
+        <feature>4 × HDMI 2.1, 4K/120 Гц, VRR, ALLM</feature>
+        <feature>Процессор α9 Gen7 с ИИ-масштабированием</feature>
+        <feature>Dolby Vision и Dolby Atmos</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Диагональ" value="55 дюймов (139 см)"/>
+        <spec group="Основное" name="Разрешение" value="3840 × 2160 (4K)"/>
+        <spec group="Основное" name="Тип панели" value="OLED evo"/>
+        <spec group="Звук" name="Мощность" value="2 × 10 Вт, Dolby Atmos"/>
+        <spec group="Подключение" name="Порты" value="4 × HDMI 2.1, 3 × USB, LAN"/>
+        <spec group="Комплект" name="В комплекте" value="подставка, пульт Magic Remote"/>
+      </specs>
+      <reviews>
+        <review author="Станислав Р." rating="5" date="2026-10-19">Чёрный действительно чёрный, PS5 раскрылась на 120 Гц. Яркости хватает даже днём.</review>
+        <review author="Лидия Ж." rating="4" date="2026-09-25">Картинка отличная, но глянцевый экран отражает окно напротив.</review>
+      </reviews>
+    </product>
+
+    <product id="tv-samsung-qe55q70d" category="tv" brand="Samsung" price="2199"
+             rating="4.6" reviews="154" stock="in" isNew="false">
+      <name>Samsung QE55Q70D</name>
+      <short>QLED-телевизор 55 дюймов с подсветкой Quantum Dot и 120 Гц.</short>
+      <images>
+        <image src="assets/products/tv-samsung-qe55q70d.svg" alt="QLED-телевизор Samsung QE55Q70D на подставке"/>
+      </images>
+      <description>QLED-панель с высокой яркостью для светлых гостиных. Технология Motion Xcelerator 120 Гц сглаживает спорт и игры, а Tizen предлагает все популярные сервисы без приставки.</description>
+      <features>
+        <feature>Квантовые точки, 100 % объёма цвета</feature>
+        <feature>Motion Xcelerator 120 Гц и ALLM</feature>
+        <feature>Платформа Tizen и голосовой помощник</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Диагональ" value="55 дюймов (139 см)"/>
+        <spec group="Основное" name="Разрешение" value="3840 × 2160 (4K)"/>
+        <spec group="Основное" name="Тип панели" value="QLED, Direct Full Array"/>
+        <spec group="Звук" name="Мощность" value="2 × 10 Вт, Q-Symphony"/>
+        <spec group="Подключение" name="Порты" value="4 × HDMI, 2 × USB, LAN"/>
+        <spec group="Комплект" name="В комплекте" value="подставка, пульт SolarCell"/>
+      </specs>
+      <reviews>
+        <review author="Валентина П." rating="5" date="2026-08-16">Яркий, цвета сочные, в дневной комнате смотрится лучше OLED-соседа.</review>
+        <review author="Артур Н." rating="4" date="2026-07-19">Углы обзора чуть хуже, чем у OLED, но для своей цены отлично.</review>
+      </reviews>
+    </product>
+
+    <product id="tv-xiaomi-a2-43" category="tv" brand="Xiaomi" price="899"
+             rating="4.3" reviews="267" stock="in" isNew="false">
+      <name>Xiaomi TV A2 43</name>
+      <short>Бюджетный 43-дюймовый 4K-телевизор с Android TV и Chromecast.</short>
+      <images>
+        <image src="assets/products/tv-xiaomi-a2-43.svg" alt="Телевизор Xiaomi TV A2 43 дюйма"/>
+      </images>
+      <description>Телевизор для спальни или дачи: 4K-панель, Android TV с Google Assistant и встроенный Chromecast. Тонкий корпус и безрамочный дизайн визуально не перегружают небольшую комнату.</description>
+      <features>
+        <feature>4K HDR10 и Dolby Vision</feature>
+        <feature>Android TV 11, Google Assistant, Chromecast</feature>
+        <feature>Два динамика 12 Вт с Dolby Audio</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Диагональ" value="43 дюйма (108 см)"/>
+        <spec group="Основное" name="Разрешение" value="3840 × 2160 (4K)"/>
+        <spec group="Звук" name="Мощность" value="2 × 12 Вт"/>
+        <spec group="Подключение" name="Порты" value="3 × HDMI, 2 × USB, LAN, Wi-Fi"/>
+        <spec group="Комплект" name="В комплекте" value="подставка, пульт, батарейки"/>
+      </specs>
+      <reviews>
+        <review author="Тимур Б." rating="5" date="2026-06-11">За эти деньги — лучший вариант на кухню, Android TV шустрый.</review>
+        <review author="Анастасия К." rating="3" date="2026-05-14">Картинка нормальная, но звук тихий — без саундбара не обойтись.</review>
+      </reviews>
+    </product>
+
+    <product id="tv-epson-tw6250" category="tv" brand="Epson" badge="new" price="2899"
+             rating="4.5" reviews="47" stock="in" isNew="true">
+      <name>Epson EH-TW6250</name>
+      <short>Проектор 4K PRO-UHD с Android TV и подсветкой 2800 лм.</short>
+      <images>
+        <image src="assets/products/tv-epson-tw6250.svg" alt="Проектор Epson EH-TW6250, белый"/>
+      </images>
+      <description>Проектор для домашнего кинотеатра: изображение до 500 дюймов, сдвиг объектива и коррекция трапеции упрощают установку. Встроенная платформа Android TV избавляет от лишней приставки.</description>
+      <features>
+        <feature>4K PRO-UHD, HDR10, 2800 лм</feature>
+        <feature>Сдвиг объектива и коррекция трапеции</feature>
+        <feature>Android TV и Bluetooth-выход на саундбар</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Тип" value="LCD, 3LCD"/>
+        <spec group="Основное" name="Яркость" value="2800 лм"/>
+        <spec group="Основное" name="Разрешение" value="4K PRO-UHD (3840 × 2160)"/>
+        <spec group="Звук" name="Динамики" value="2 × 10 Вт"/>
+        <spec group="Подключение" name="Порты" value="2 × HDMI, USB, Bluetooth"/>
+        <spec group="Комплект" name="В комплекте" value="пульт, кабель питания, крышка объектива"/>
+      </specs>
+      <reviews>
+        <review author="Михаил Е." rating="5" date="2026-10-22">Смотрим кино на стене 120 дюймов — картинка яркая даже с включённым светом.</review>
+      </reviews>
+    </product>
+
+    <!-- ==================== Съёмка и звук ==================== -->
+    <product id="cam-gopro-hero12" category="cameras" brand="GoPro" badge="hit" price="1399"
+             rating="4.7" reviews="189" stock="in" isNew="false">
+      <name>GoPro HERO12 Black</name>
+      <short>Экшн-камера с 5.3K/60, HyperSmooth 6.0 и автономностью до 70 минут в 5.3K.</short>
+      <images>
+        <image src="assets/products/cam-gopro-hero12.svg" alt="Экшн-камера GoPro HERO12 Black"/>
+      </images>
+      <description>Флагманская экшн-камера: 5.3K при 60 кадрах в секунду, стабилизация HyperSmooth 6.0 и поддержка HDR. Съёмка под водой до 10 метров без бокса, два дисплея и крепление с двумя зубцами.</description>
+      <features>
+        <feature>5.3K/60, 4K/120, 2.7K/240 кадров в секунду</feature>
+        <feature>HyperSmooth 6.0 с горизонтом 360°</feature>
+        <feature>Водонепроницаемость до 10 м без бокса</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Сенсор" value="1/1.9 дюйма, 27 Мп"/>
+        <spec group="Основное" name="Видео" value="5.3K/60, 4K/120, 1080p/240"/>
+        <spec group="Звук" name="Микрофоны" value="3, ветрозащита, Bluetooth-микрофоны"/>
+        <spec group="Питание" name="Автономность" value="до 70 мин в 5.3K/30"/>
+        <spec group="Комплект" name="В комплекте" value="аккумулятор, кабель USB-C, крепление"/>
+      </specs>
+      <reviews>
+        <review author="Кирилл Д." rating="5" date="2026-09-08">Стабилизация на велосипеде — как на стедикаме, батарея держит спокойно.</review>
+        <review author="Софья Р." rating="4" date="2026-08-25">Видео отличное, но меню перегружено, первые дни путалась в настройках.</review>
+      </reviews>
+    </product>
+
+    <product id="cam-canon-r50" category="cameras" brand="Canon" price="2499"
+             rating="4.8" reviews="112" stock="in" isNew="false">
+      <name>Canon EOS R50 Kit</name>
+      <short>Беззеркальная камера APS-C с объективом 18–45 мм и 4K/30.</short>
+      <images>
+        <image src="assets/products/cam-canon-r50.svg" alt="Беззеркальная камера Canon EOS R50 с объективом"/>
+      </images>
+      <description>Компактная беззеркалка для путешествий: 24,2 Мп, автофокус Dual Pixel CMOS AF II с распознаванием людей и животных, видео 4K/30 без обрезки. Поворотный экран удобен для влогов.</description>
+      <features>
+        <feature>24,2 Мп APS-C и автофокус по глазам</feature>
+        <feature>4K/30 без кропа, Full HD/120</feature>
+        <feature>Поворотный экран и электронный видоискатель</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Матрица" value="APS-C, 24,2 Мп CMOS"/>
+        <spec group="Основное" name="Байонет" value="Canon RF"/>
+        <spec group="Звук" name="Видео" value="4K/30, 1080p/120"/>
+        <spec group="Подключение" name="Интерфейсы" value="Wi-Fi, Bluetooth, USB-C, HDMI micro"/>
+        <spec group="Комплект" name="В комплекте" value="объектив RF-S 18–45 мм, аккумулятор, зарядка"/>
+      </specs>
+      <reviews>
+        <review author="Арина Т." rating="5" date="2026-07-07">Для первого серьёзного аппарата — идеально: лёгкая, автофокус цепкий, видео чистое.</review>
+      </reviews>
+    </product>
+
+    <product id="cam-rode-wireless-go" category="cameras" brand="RØDE" price="799"
+             rating="4.6" reviews="93" stock="in" isNew="false">
+      <name>RØDE Wireless GO II</name>
+      <short>Двухканальная беспроводная микрофонная система с записью на борту.</short>
+      <images>
+        <image src="assets/products/cam-rode-wireless-go.svg" alt="Беспроводная микрофонная система RØDE Wireless GO II"/>
+      </images>
+      <description>Комплект из двух передатчиков и приёмника: до 200 метров связи, встроенная запись 24 бит и 32 ГБ памяти в каждом передатчике. Работает с камерами, телефонами и компьютерами.</description>
+      <features>
+        <feature>2 передатчика и приёмник, до 200 м</feature>
+        <feature>Встроенная запись на 32 ГБ в каждом передатчике</feature>
+        <feature>USB-C, 3,5 мм TRS и Lightning-адаптер</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Тип" value="Беспроводная система, 2 канала"/>
+        <spec group="Звук" name="Запись" value="24 бит / 48 кГц, 32 ГБ на передатчике"/>
+        <spec group="Подключение" name="Интерфейсы" value="USB-C, 3,5 мм TRS, Lightning"/>
+        <spec group="Питание" name="Автономность" value="до 7 ч записи"/>
+        <spec group="Комплект" name="В комплекте" value="2 передатчика, приёмник, чехол, кабели"/>
+      </specs>
+      <reviews>
+        <review author="Олег М." rating="5" date="2026-09-02">Пишу интервью на улице — ветер почти не слышно, резервная запись спасает.</review>
+        <review author="Дарья Н." rating="4" date="2026-08-12">Звук чистый, но клипсы хлипкие, лучше докупить ветрозащиту.</review>
+      </reviews>
+    </product>
+
+    <product id="cam-dji-action4" category="cameras" brand="DJI" badge="new" price="1099"
+             rating="4.6" reviews="76" stock="in" isNew="true">
+      <name>DJI Osmo Action 4</name>
+      <short>Экшн-камера с сенсором 1/1.3 дюйма и стабилизацией RockSteady 3.0.</short>
+      <images>
+        <image src="assets/products/cam-dji-action4.svg" alt="Экшн-камера DJI Osmo Action 4"/>
+      </images>
+      <description>Камера для съёмки в сложных условиях: крупный сенсор даёт чистую картинку вечером, а два дисплея и быстрая смена аккумулятора упрощают работу. Магнитное крепление совместимо с аксессуарами DJI.</description>
+      <features>
+        <feature>Сенсор 1/1.3 дюйма, 4K/120</feature>
+        <feature>RockSteady 3.0 и горизонт 360°</feature>
+        <feature>Два сенсорных дисплея, влагозащита до 18 м</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Сенсор" value="1/1.3 дюйма, 10 Мп"/>
+        <spec group="Основное" name="Видео" value="4K/120, 2.7K/120"/>
+        <spec group="Звук" name="Микрофоны" value="3, ветрозащита, внешние микрофоны"/>
+        <spec group="Питание" name="Автономность" value="до 160 мин в 1080p"/>
+        <spec group="Комплект" name="В комплекте" value="аккумулятор, чехол, крепление, кабель"/>
+      </specs>
+      <reviews>
+        <review author="Игнат В." rating="5" date="2026-10-16">Ночью снимает заметно чище GoPro, магнитное крепление удобное.</review>
+      </reviews>
+    </product>
+
+    <!-- ==================== Аксессуары ==================== -->
+    <product id="acc-ugreen-hdmi" category="accessories" brand="UGREEN" price="79"
+             rating="4.5" reviews="340" stock="in" isNew="false">
+      <name>UGREEN HDMI 2.1, 2 м</name>
+      <short>Сертифицированный кабель 8K/60 и 4K/120 для консолей и телевизоров.</short>
+      <images>
+        <image src="assets/products/acc-ugreen-hdmi.svg" alt="Кабель UGREEN HDMI 2.1, 2 метра"/>
+      </images>
+      <description>Кабель с пропускной способностью 48 Гбит/с и поддержкой 8K/60, 4K/120, HDR и eARC. Коннекторы с алюминиевым корпусом и двойной экранировкой не ловят помехи.</description>
+      <features>
+        <feature>48 Гбит/с, 8K/60, 4K/120, HDR, eARC</feature>
+        <feature>Двойная экранировка и позолоченные контакты</feature>
+        <feature>Длина 2 м, гарантия 24 месяца</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Стандарт" value="HDMI 2.1, 48 Гбит/с"/>
+        <spec group="Основное" name="Длина" value="2 м"/>
+        <spec group="Подключение" name="Разъёмы" value="HDMI-A — HDMI-A, позолота"/>
+        <spec group="Комплект" name="В комплекте" value="кабель, упаковка"/>
+      </specs>
+      <reviews>
+        <review author="Матвей С." rating="5" date="2026-06-18">За 80 рублей — честные 4K/120, PS5 видит сразу.</review>
+      </reviews>
+    </product>
+
+    <product id="acc-kanto-sp26pl" category="accessories" brand="Kanto" price="359"
+             rating="4.7" reviews="26" stock="in" isNew="false">
+      <name>Стойки Kanto SP26PL</name>
+      <short>Пара настольных стоек 26 см с возможностью подъёма до 30 см.</short>
+      <images>
+        <image src="assets/products/acc-kanto-sp26pl.svg" alt="Пара настольных акустических стоек Kanto SP26PL"/>
+      </images>
+      <description>Металлические стойки для полочных колонок: высота регулируется от 26 до 30 см, в комплекте шипы и резиновые накладки. Заполняются песком для устойчивости и гашения вибраций.</description>
+      <features>
+        <feature>Регулируемая высота 26–30 см</feature>
+        <feature>Площадка 15 × 15 см с резиновыми накладками</feature>
+        <feature>Заполнение песком, скрытая прокладка кабеля</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Высота" value="26–30 см"/>
+        <spec group="Основное" name="Материал" value="сталь, порошковая покраска"/>
+        <spec group="Комплект" name="В комплекте" value="2 стойки, шипы, накладки, инструкция"/>
+      </specs>
+      <reviews>
+        <review author="Вера А." rating="5" date="2026-07-24">Колонки встали на уровне ушей, вибрации ушли. Собралось за 15 минут.</review>
+      </reviews>
+    </product>
+
+    <product id="acc-rode-psa1" category="accessories" brand="RØDE" price="329"
+             rating="4.8" reviews="44" stock="in" isNew="false">
+      <name>RØDE PSA1+</name>
+      <short>Настольная пантограф-стойка для микрофона с плавной регулировкой.</short>
+      <images>
+        <image src="assets/products/acc-rode-psa1.svg" alt="Настольная стойка-пантограф RØDE PSA1+"/>
+      </images>
+      <description>Стойка с увеличенным вылетом и тихими пружинами: не скрипит на записи и держит тяжёлые микрофоны. Крепление на стол толщиной до 55 мм, переходник 3/8 дюйма в комплекте.</description>
+      <features>
+        <feature>вылет до 940 мм, нагрузка до 1,5 кг</feature>
+        <feature>Крепление на стол до 55 мм</feature>
+        <feature>Скрытая прокладка кабеля</feature>
+      </features>
+      <specs>
+        <spec group="Основное" name="Тип" value="Пантограф настольный"/>
+        <spec group="Основное" name="Нагрузка" value="до 1,5 кг"/>
+        <spec group="Комплект" name="В комплекте" value="стойка, адаптер 3/8, ключ"/>
+      </specs>
+      <reviews>
+        <review author="Глеб Р." rating="5" date="2026-09-27">Пружины действительно бесшумные, микрофон держит без провисаний.</review>
+      </reviews>
+    </product>
+  </products>
+</catalog>

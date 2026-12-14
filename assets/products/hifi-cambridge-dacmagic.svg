@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Настольный ЦАП Cambridge Audio DacMagic 200M">
+  <defs>
+    <linearGradient id="alu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8ecf2"/><stop offset=".45" stop-color="#c2c9d3"/><stop offset="1" stop-color="#8d95a3"/>
+    </linearGradient>
+    <linearGradient id="knob" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5f7fa"/><stop offset=".55" stop-color="#cdd3dc"/><stop offset="1" stop-color="#7e8796"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c1116"/><stop offset="1" stop-color="#1a242c"/>
+    </linearGradient>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="360" rx="200" ry="24" fill="url(#sh)"/>
+  <rect x="150" y="150" width="300" height="160" rx="10" fill="#161a20"/>
+  <rect x="144" y="162" width="312" height="136" rx="8" fill="url(#alu)"/>
+  <rect x="144" y="162" width="312" height="18" rx="8" fill="#ffffff" opacity=".4"/>
+  <rect x="168" y="200" width="120" height="46" rx="4" fill="url(#screen)"/>
+  <text x="228" y="222" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#8b95a5">PCM 192</text>
+  <text x="228" y="237" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#c8ff3d">24 BIT</text>
+  <circle cx="404" cy="222" r="30" fill="url(#knob)"/>
+  <circle cx="404" cy="222" r="21" fill="none" stroke="#6d7686" stroke-width="1.4"/>
+  <path d="M404 222V205" stroke="#4a515d" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="168" cy="272" r="5" fill="#57c785"/>
+  <circle cx="186" cy="272" r="5" fill="#4fd8c8"/>
+  <circle cx="204" cy="272" r="5" fill="#c8ff3d"/>
+  <text x="404" y="274" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="9" letter-spacing="2" fill="#5c6574">CAMBRIDGE</text>
+  <rect x="150" y="306" width="300" height="6" rx="3" fill="#0b0d10"/>
+  <rect x="170" y="318" width="60" height="8" rx="4" fill="#0d1015" opacity=".35"/>
+  <rect x="370" y="318" width="60" height="8" rx="4" fill="#0d1015" opacity=".35"/>
+</svg>

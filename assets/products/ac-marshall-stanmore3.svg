@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Полочная колонка Marshall Stanmore III с латунными регуляторами">
+  <defs>
+    <linearGradient id="box" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#33333a"/><stop offset=".5" stop-color="#1d1d22"/><stop offset="1" stop-color="#101013"/>
+    </linearGradient>
+    <linearGradient id="cone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b2b31"/><stop offset=".6" stop-color="#16161a"/><stop offset="1" stop-color="#0b0b0e"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0d090"/><stop offset=".5" stop-color="#c9a35a"/><stop offset="1" stop-color="#8a6a30"/>
+    </linearGradient>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="404" rx="190" ry="24" fill="url(#sh)"/>
+  <rect x="160" y="150" width="280" height="216" rx="12" fill="url(#box)"/>
+  <rect x="172" y="162" width="256" height="192" rx="8" fill="#0d0d10"/>
+  <rect x="160" y="150" width="280" height="216" rx="12" fill="none" stroke="#3a3a42"/>
+  <circle cx="248" cy="258" r="52" fill="url(#cone)"/>
+  <circle cx="248" cy="258" r="52" fill="none" stroke="#3c3c44" stroke-width="2"/>
+  <circle cx="248" cy="258" r="34" fill="#0a0a0c"/>
+  <circle cx="248" cy="258" r="14" fill="#1d1d22"/>
+  <circle cx="366" cy="226" r="24" fill="url(#cone)"/>
+  <circle cx="366" cy="226" r="24" fill="none" stroke="#3c3c44" stroke-width="1.6"/>
+  <circle cx="366" cy="226" r="8" fill="#0a0a0c"/>
+  <circle cx="366" cy="290" r="9" fill="none" stroke="url(#brass)" stroke-width="2.4"/>
+  <circle cx="196" cy="316" r="14" fill="none" stroke="url(#brass)" stroke-width="2.4"/>
+  <circle cx="236" cy="316" r="14" fill="none" stroke="url(#brass)" stroke-width="2.4"/>
+  <path d="M188 180h84" stroke="url(#brass)" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <path d="M160 340h280" stroke="#ffffff" stroke-opacity=".06"/>
+  <circle cx="420" cy="196" r="4" fill="#c8ff3d"/>
+</svg>

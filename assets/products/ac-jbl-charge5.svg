@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Портативная колонка JBL Charge 5, синяя">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b6aa3"/><stop offset=".45" stop-color="#1d4d7c"/><stop offset="1" stop-color="#10293f"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3f48"/><stop offset="1" stop-color="#14171c"/>
+    </linearGradient>
+    <pattern id="mesh" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#ffffff" opacity=".12"/>
+    </pattern>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="392" rx="190" ry="24" fill="url(#sh)"/>
+  <rect x="128" y="150" width="344" height="196" rx="92" fill="url(#body)"/>
+  <rect x="128" y="150" width="344" height="196" rx="92" fill="url(#mesh)"/>
+  <rect x="150" y="168" width="300" height="52" rx="26" fill="#ffffff" opacity=".07"/>
+  <rect x="112" y="206" width="26" height="84" rx="13" fill="url(#cap)"/>
+  <rect x="462" y="206" width="26" height="84" rx="13" fill="url(#cap)"/>
+  <circle cx="300" cy="248" r="46" fill="#0d1420" opacity=".55"/>
+  <circle cx="300" cy="248" r="46" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="1.5"/>
+  <text x="300" y="260" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="30" font-weight="800" letter-spacing="2" fill="#ffffff">JBL</text>
+  <circle cx="300" cy="318" r="7" fill="#c8ff3d"/>
+  <g fill="#d6dbe3" opacity=".75">
+    <circle cx="196" cy="196" r="4"/><circle cx="216" cy="196" r="4"/><circle cx="236" cy="196" r="4"/>
+    <circle cx="376" cy="196" r="4"/><circle cx="396" cy="196" r="4"/>
+  </g>
+  <path d="M180 320h240" stroke="#000" stroke-opacity=".25" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Доставка, оплата и гарантия — VOLT</title>
+  <meta name="description" content="Доставка по Минску и Беларуси, способы оплаты, гарантия 24 месяца и возврат техники в магазине VOLT.">
+  <meta name="theme-color" content="#0a0b0e">
+  <link rel="icon" href="assets/svg/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m16.4 16.4 4.6 4.6"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M20.6 4.9a5.4 5.4 0 0 0-7.7 0L12 5.8l-.9-.9a5.4 5.4 0 0 0-7.7 7.7l8.6 8.6 8.6-8.6a5.4 5.4 0 0 0 0-7.7z"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M5.8 8h12.4l1 11.2a1.8 1.8 0 0 1-1.8 1.8H6.6a1.8 1.8 0 0 1-1.8-1.8z"/><path d="M9 8V6.2a3 3 0 0 1 6 0V8" stroke-linecap="round"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 5l7 7-7 7"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H5M11 5l-7 7 7 7"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V5M5 12l7-7 7 7"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 12h14"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M10 11v6M14 11v6M9 7V4h6v3M6.6 7l.9 13h9l.9-13"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.6l2.5 5.1 5.6.8-4 4 1 5.6-5.1-2.7-5.1 2.7 1-5.6-4-4 5.6-.8z"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M2.5 6.5h10.5v9H2.5z"/><path d="M13 9.5h4l3.5 3.5v2.5H13z"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.2-3 7.3-7 9-4-1.7-7-4.8-7-9V6z"/><path d="m9 12 2 2 4-4" stroke-linecap="round"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18" stroke-linecap="round"/></symbol>
+  <symbol id="i-headphones" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4" height="7" rx="2"/><rect x="17" y="13" width="4" height="7" rx="2"/></symbol>
+  <symbol id="i-speaker" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><circle cx="12" cy="15" r="3.2"/><circle cx="12" cy="7.5" r="1.2"/></symbol>
+  <symbol id="i-amp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2.5" y="8" width="19" height="8" rx="2"/><circle cx="7" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><path d="M16.5 12h2.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-tv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="13" rx="2"/><path d="M9 21h6M12 17.5V21"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="13" rx="2.5"/><circle cx="12" cy="13.5" r="4"/><path d="M8.5 7 10 4.5h4L15.5 7"/></symbol>
+  <symbol id="i-cable" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M7 3v5a5 5 0 0 0 10 0V3"/><path d="M5 3h4M15 3h4M12 13v8"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M7 3h3l2 5-2.5 1.6a12 12 0 0 0 5 5L16 12l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 5 5.2 2 2 0 0 1 7 3z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24" fill="currentColor"><path d="M13.2 2 5 13.3h5.6L9.6 22l8.4-11.3H12.6z"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.2"/><circle cx="12" cy="16.6" r="0.9" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-package" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 2.8 3 7.4v9.2l9 4.6 9-4.6V7.4z"/><path d="m3 7.4 9 4.6 9-4.6M12 12v9.2"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v5h-5"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M21.5 2.5 11 13"/><path d="M21.5 2.5 15 21.5l-4-8.5-8.5-4z"/></symbol>
+</svg>
+
+<header class="header">
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__city">
+        <svg aria-hidden="true"><use href="#i-pin"/></svg> Минск
+      </span>
+      <span class="topbar__schedule">
+        <svg aria-hidden="true"><use href="#i-clock"/></svg> Пн–вс, 10:00–21:00
+      </span>
+      <nav class="topbar__nav" aria-label="Сервисные ссылки">
+        <a href="delivery.html">Доставка и оплата</a>
+        <a href="delivery.html#warranty">Гарантия</a>
+        <a href="about.html">О магазине</a>
+        <a href="contacts.html">Контакты</a>
+        <a class="topbar__phone" href="tel:+375295551010">+375 (29) 555-10-10</a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="container header__main">
+    <a class="logo" href="index.html" aria-label="VOLT — на главную">
+      <span class="logo__mark"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span>
+      <span>
+        <span class="logo__word">VOLT</span>
+        <span class="logo__sub">аудио- и видеотехника</span>
+      </span>
+    </a>
+
+    <form class="header-search" action="catalog.html" method="get" role="search">
+      <label class="sr-only" for="header-q">Поиск по каталогу</label>
+      <input class="header-search__input" id="header-q" type="search" name="q"
+             placeholder="Поиск: наушники, телевизор, Sony" autocomplete="off">
+      <button class="header-search__btn" type="submit">
+        <svg aria-hidden="true"><use href="#i-search"/></svg> Найти
+      </button>
+    </form>
+
+    <div class="header__actions">
+      <a class="header-action" href="favorites.html">
+        <svg aria-hidden="true"><use href="#i-heart"/></svg>
+        <span>Избранное</span>
+        <span class="header-action__count" data-fav-count hidden>0</span>
+      </a>
+      <a class="header-action header-action--cart" href="cart.html">
+        <svg aria-hidden="true"><use href="#i-cart"/></svg>
+        <span>Корзина</span>
+        <span class="header-action__count" data-cart-count hidden>0</span>
+      </a>
+      <button class="header__search-toggle" type="button" data-search-open aria-label="Открыть поиск">
+        <svg aria-hidden="true"><use href="#i-search"/></svg>
+      </button>
+      <button class="header__burger" type="button" data-menu-toggle
+              aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню">
+        <svg aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav class="catalog-nav" aria-label="Категории товаров">
+    <div class="container catalog-nav__inner">
+      <a class="catalog-nav__link catalog-nav__link--all" href="catalog.html">
+        <svg aria-hidden="true"><use href="#i-menu"/></svg> Все категории
+      </a>
+      <a class="catalog-nav__link" href="catalog.html?category=headphones">Наушники</a>
+      <a class="catalog-nav__link" href="catalog.html?category=acoustics">Акустика</a>
+      <a class="catalog-nav__link" href="catalog.html?category=hifi">Hi-Fi</a>
+      <a class="catalog-nav__link" href="catalog.html?category=tv">Телевизоры и проекторы</a>
+      <a class="catalog-nav__link" href="catalog.html?category=cameras">Съёмка и звук</a>
+      <a class="catalog-nav__link" href="catalog.html?category=accessories">Аксессуары</a>
+      <a class="catalog-nav__link" href="delivery.html">Доставка</a>
+    </div>
+  </nav>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" aria-label="Меню">
+  <div class="mobile-menu__head">
+    <span class="logo__word">VOLT</span>
+    <button class="mobile-menu__close" type="button" data-menu-close aria-label="Закрыть меню">
+      <svg aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+    <a class="mobile-menu__link" href="catalog.html">Все товары</a>
+    <a class="mobile-menu__link" href="catalog.html?category=headphones">Наушники</a>
+    <a class="mobile-menu__link" href="catalog.html?category=acoustics">Акустика</a>
+    <a class="mobile-menu__link" href="catalog.html?category=hifi">Hi-Fi</a>
+    <a class="mobile-menu__link" href="catalog.html?category=tv">Телевизоры и проекторы</a>
+    <a class="mobile-menu__link" href="catalog.html?category=cameras">Съёмка и звук</a>
+    <a class="mobile-menu__link" href="catalog.html?category=accessories">Аксессуары</a>
+    <a class="mobile-menu__link" href="delivery.html">Доставка и оплата</a>
+    <a class="mobile-menu__link" href="about.html">О магазине</a>
+    <a class="mobile-menu__link" href="contacts.html">Контакты</a>
+  </nav>
+  <div class="mobile-menu__contacts">
+    <a class="mobile-menu__phone" href="tel:+375295551010">+375 (29) 555-10-10</a>
+    <span>Минск, ул. Немига 5 · пн–вс 10:00–21:00</span>
+  </div>
+</div>
+
+<div class="search-panel" id="search-panel" role="dialog" aria-modal="true" aria-label="Поиск по каталогу">
+  <div class="search-panel__box">
+    <div class="search-panel__field">
+      <svg aria-hidden="true"><use href="#i-search"/></svg>
+      <label class="sr-only" for="search-panel-input">Поиск</label>
+      <input class="search-panel__input" id="search-panel-input" type="search"
+             placeholder="Поиск: наушники, телевизор, Sony" data-search-input autocomplete="off">
+      <button class="icon-btn" type="button" data-search-close aria-label="Закрыть поиск">
+        <svg aria-hidden="true" style="width:16px;height:16px"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <div class="search-results" data-search-results></div>
+  </div>
+</div>
+
+<main id="main">
+  <section class="page-head">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Главная</a>
+        <svg aria-hidden="true"><use href="#i-chevron-right"/></svg>
+        <span aria-current="page">Доставка и оплата</span>
+      </nav>
+      <h1 class="page-title">Доставка, оплата и гарантия</h1>
+      <p class="page-lead">
+        Отправляем заказы по всей Беларуси, проверяем технику перед отправкой и принимаем оплату удобным способом.
+        Ниже — сроки, стоимость и правила возврата.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="delivery-grid">
+        <article class="delivery-card">
+          <span class="delivery-card__icon"><svg aria-hidden="true"><use href="#i-truck"/></svg></span>
+          <h2 class="delivery-card__title">Курьер по Минску</h2>
+          <p class="delivery-card__text">Доставка на следующий день, в день заказа — при оформлении до 13:00. Проверка техники при получении.</p>
+          <p class="delivery-card__price">12 Br · бесплатно от 250 Br</p>
+        </article>
+        <article class="delivery-card">
+          <span class="delivery-card__icon"><svg aria-hidden="true"><use href="#i-package"/></svg></span>
+          <h2 class="delivery-card__title">Почта и пункты выдачи</h2>
+          <p class="delivery-card__text">Беларусь, 2–4 рабочих дня. Отслеживание по номеру заказа, хрупкие посылки — с дополнительной упаковкой.</p>
+          <p class="delivery-card__price">8 Br · бесплатно от 250 Br</p>
+        </article>
+        <article class="delivery-card">
+          <span class="delivery-card__icon"><svg aria-hidden="true"><use href="#i-pin"/></svg></span>
+          <h2 class="delivery-card__title">Самовывоз из шоурума</h2>
+          <p class="delivery-card__text">Минск, ул. Немига 5. Заказ готов через 2 часа, храним 5 дней. Можно послушать перед оплатой.</p>
+          <p class="delivery-card__price">Бесплатно</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" aria-labelledby="terms-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__text">
+          <p class="eyebrow">Сроки</p>
+          <h2 class="section-title" id="terms-title">Куда и когда приедет заказ</h2>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th scope="col">Населённый пункт</th>
+              <th scope="col">Способ</th>
+              <th scope="col">Срок</th>
+              <th scope="col">Стоимость</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Минск</td><td>Курьер</td><td>1 день</td><td>12 Br</td></tr>
+            <tr><td>Минский район</td><td>Курьер</td><td>1–2 дня</td><td>12 Br</td></tr>
+            <tr><td>Областные центры</td><td>Почта / пункт выдачи</td><td>2–3 дня</td><td>8 Br</td></tr>
+            <tr><td>Остальная Беларусь</td><td>Почта / пункт выдачи</td><td>3–4 дня</td><td>8 Br</td></tr>
+            <tr><td>Шоурум, Немига 5</td><td>Самовывоз</td><td>через 2 часа</td><td>бесплатно</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="promo-hint" style="margin-top:14px">Заказы от 250 Br доставляем бесплатно любым способом. Демонстрационные цены.</p>
+    </div>
+  </section>
+
+  <section class="section section--tight" aria-labelledby="payment-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__text">
+          <p class="eyebrow">Оплата</p>
+          <h2 class="section-title" id="payment-title">Как можно заплатить</h2>
+        </div>
+      </div>
+      <div class="delivery-grid">
+        <article class="delivery-card">
+          <span class="delivery-card__icon"><svg aria-hidden="true"><use href="#i-card"/></svg></span>
+          <h2 class="delivery-card__title">Картой онлайн</h2>
+          <p class="delivery-card__text">Visa, Mastercard и БЕЛКАРТ. Оплата в момент оформления, чек приходит на e-mail.</p>
+        </article>
+        <article class="delivery-card">
+          <span class="delivery-card__icon"><svg aria-hidden="true"><use href="#i-lock"/></svg></span>
+          <h2 class="delivery-card__title">Рассрочка</h2>
+          <p class="delivery-card__text">На 6 или 12 месяцев для заказов от 500 Br. Оформляется в шоуруме по паспорту.</p>
+        </article>
+        <article class="delivery-card">
+          <span class="delivery-card__icon"><svg aria-hidden="true"><use href="#i-package"/></svg></span>
+          <h2 class="delivery-card__title">При получении</h2>
+          <p class="delivery-card__text">Наличными или картой курьеру после проверки техники. Для почты — наложенный платёж.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" id="warranty" aria-labelledby="warranty-title">
+    <div class="container container--narrow">
+      <p class="eyebrow">Гарантия</p>
+      <h2 class="section-title" id="warranty-title">24 месяца и возврат без причин</h2>
+      <div class="prose" style="margin-top:18px">
+        <p>
+          На всю технику действует официальная гарантия производителя и гарантия магазина — 24 месяца с даты покупки.
+          Гарантийный талон и чек выдаются вместе с заказом, копии хранятся в личном кабинете покупателя в шоуруме.
+        </p>
+        <ul>
+          <li>Возврат или обмен в течение 14 дней, если товар не использовался и сохранена упаковка.</li>
+          <li>Диагностика в собственном сервисе занимает до 3 рабочих дней.</li>
+          <li>На время ремонта выдаём подменные наушники или колонку.</li>
+          <li>Доставка техники в сервис по Минску — бесплатно.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" id="faq" aria-labelledby="faq-title">
+    <div class="container container--narrow">
+      <p class="eyebrow">Вопросы</p>
+      <h2 class="section-title" id="faq-title" style="margin-bottom:22px">Частые вопросы</h2>
+
+      <div class="accordion">
+        <div class="accordion__item">
+          <h3>
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              Можно ли послушать технику до покупки?
+              <svg aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </button>
+          </h3>
+          <div class="accordion__panel">
+            <div class="accordion__content"><div>
+              Да, в шоуруме на Немиге, 5 есть комната прослушивания. Принесите свой плейлист или подключите свой источник —
+              консультант поможет сравнить две-три модели на одном материале.
+            </div></div>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <h3>
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              Что делать, если товар не подошёл?
+              <svg aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </button>
+          </h3>
+          <div class="accordion__panel">
+            <div class="accordion__content"><div>
+              Вернуть или обменять технику можно в течение 14 дней при сохранении упаковки и комплектации.
+              Достаточно заказа в личном кабинете или чека — заявление оформляется в шоуруме за 10 минут.
+            </div></div>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <h3>
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              Работает ли доставка в другие города?
+              <svg aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </button>
+          </h3>
+          <div class="accordion__panel">
+            <div class="accordion__content"><div>
+              Да, отправляем по всей Беларуси почтой и в пункты выдачи. Срок — 2–4 рабочих дня, стоимость 8 Br,
+              от 250 Br доставка бесплатная. Крупную акустику и телевизоры везём транспортной компанией.
+            </div></div>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <h3>
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              Есть ли рассрочка?
+              <svg aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </button>
+          </h3>
+          <div class="accordion__panel">
+            <div class="accordion__content"><div>
+              Рассрочка на 6 или 12 месяцев доступна для заказов от 500 Br. Оформляется в шоуруме по паспорту,
+              решение банка занимает около 15 минут.
+            </div></div>
+          </div>
+        </div>
+        <div class="accordion__item">
+          <h3>
+            <button class="accordion__trigger" type="button" aria-expanded="false">
+              Как отследить заказ?
+              <svg aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </button>
+          </h3>
+          <div class="accordion__panel">
+            <div class="accordion__content"><div>
+              Номер заказа приходит на e-mail сразу после оформления. По нему менеджер сообщает статус,
+              а для почтовых отправлений выдаёт трек-номер в течение дня.
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="subscribe">
+      <div>
+        <h2 class="subscribe__title">Новинки и скидки раз в неделю</h2>
+        <p class="subscribe__text">Подборки, обзоры и закрытые распродажи. Отписаться можно в один клик.</p>
+      </div>
+      <div>
+        <form class="subscribe__form" data-form="subscribe" novalidate>
+          <div class="field">
+            <label class="sr-only" for="subscribe-email">E-mail</label>
+            <input class="input" id="subscribe-email" name="email" type="email" placeholder="name@example.com" required>
+            <p class="field__error"></p>
+          </div>
+          <button class="btn btn--primary" type="submit">Подписаться</button>
+        </form>
+        <p class="subscribe__note">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных.</p>
+      </div>
+    </div>
+
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="logo" href="index.html" aria-label="VOLT — на главную">
+          <span class="logo__mark"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span>
+          <span>
+            <span class="logo__word">VOLT</span>
+            <span class="logo__sub">аудио- и видеотехника</span>
+          </span>
+        </a>
+        <p>Магазин аудио- и видеотехники в Минске. Официальные поставки, проверка при получении, гарантия 24 месяца.</p>
+        <div class="footer__socials">
+          <a href="contacts.html" aria-label="Написать нам"><svg aria-hidden="true"><use href="#i-send"/></svg></a>
+          <a href="tel:+375295551010" aria-label="Позвонить"><svg aria-hidden="true"><use href="#i-phone"/></svg></a>
+          <a href="mailto:hello@volt.by" aria-label="Написать на e-mail"><svg aria-hidden="true"><use href="#i-mail"/></svg></a>
+        </div>
+      </div>
+
+      <div>
+        <p class="footer__col-title">Каталог</p>
+        <ul class="footer__list">
+          <li><a href="catalog.html?category=headphones">Наушники</a></li>
+          <li><a href="catalog.html?category=acoustics">Акустика</a></li>
+          <li><a href="catalog.html?category=hifi">Hi-Fi компоненты</a></li>
+          <li><a href="catalog.html?category=tv">Телевизоры и проекторы</a></li>
+          <li><a href="catalog.html?category=cameras">Съёмка и звук</a></li>
+          <li><a href="catalog.html?category=accessories">Аксессуары</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__col-title">Покупателям</p>
+        <ul class="footer__list">
+          <li><a href="delivery.html">Доставка и оплата</a></li>
+          <li><a href="delivery.html#warranty">Гарантия и возврат</a></li>
+          <li><a href="delivery.html#faq">Частые вопросы</a></li>
+          <li><a href="favorites.html">Избранное</a></li>
+          <li><a href="cart.html">Корзина</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__col-title">Контакты</p>
+        <ul class="footer__list">
+          <li><a class="footer__phone" href="tel:+375295551010">+375 (29) 555-10-10</a></li>
+          <li><a href="mailto:hello@volt.by">hello@volt.by</a></li>
+          <li>Минск, ул. Немига 5</li>
+          <li>Пн–вс, 10:00–21:00</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2014–<span data-year>2026</span> VOLT. Учебный проект: цены и наличие не являются публичной офертой.</p>
+      <div class="footer__legal">
+        <a href="delivery.html#warranty">Гарантия</a>
+        <a href="delivery.html#faq">Вопросы</a>
+        <a href="sitemap.xml">Карта сайта</a>
+      </div>
+      <div class="footer__pay" aria-label="Способы оплаты">
+        <span class="badge badge--soft">Visa</span>
+        <span class="badge badge--soft">Mastercard</span>
+        <span class="badge badge--soft">БЕЛКАРТ</span>
+      </div>
+    </div>
+  </div></footer>
+
+<script src="js/config.js" defer></script>
+<script src="assets/vendor/jquery-3.7.1.min.js" defer></script>
+<script src="js/data.js" defer></script>
+<script src="js/ui.js" defer></script>
+<script src="js/cart.js" defer></script>
+<script src="js/catalog.js" defer></script>
+<script src="js/product.js" defer></script>
+<script src="js/home.js" defer></script>
+<script src="js/forms.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>

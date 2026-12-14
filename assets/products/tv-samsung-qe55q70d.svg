@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="QLED-телевизор Samsung QE55Q70D с серебристой рамкой">
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfd6df"/><stop offset=".5" stop-color="#98a1ae"/><stop offset="1" stop-color="#5c6472"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1020"/><stop offset=".5" stop-color="#2a1530"/><stop offset="1" stop-color="#0d0712"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffd9a0"/><stop offset=".5" stop-color="#f5a25d" stop-opacity=".85"/><stop offset="1" stop-color="#f5a25d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#241326"/><stop offset="1" stop-color="#0b0610"/>
+    </linearGradient>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".6"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="404" rx="240" ry="22" fill="url(#sh)"/>
+  <rect x="52" y="76" width="496" height="290" rx="6" fill="url(#frame)"/>
+  <rect x="58" y="82" width="484" height="272" rx="3" fill="url(#sky)"/>
+  <circle cx="214" cy="188" r="66" fill="url(#sun)"/>
+  <circle cx="214" cy="188" r="20" fill="#ffd9a0" opacity=".85"/>
+  <path d="M58 292c66-44 118-4 178 10s104 8 156-18 96-32 150-16v86H58z" fill="url(#hill)"/>
+  <path d="M58 268c54-20 104 8 156 18s112 0 164-22 104-24 164-6" fill="none" stroke="#f5a25d" stroke-opacity=".28" stroke-width="1.5"/>
+  <rect x="58" y="82" width="484" height="272" rx="3" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+  <rect x="58" y="346" width="484" height="8" fill="#4b5260"/>
+  <rect x="300" y="366" width="10" height="16" fill="#3a4150"/>
+  <rect x="210" y="380" width="180" height="10" rx="5" fill="#2a303b"/>
+  <circle cx="300" cy="392" r="2" fill="#8b95a5"/>
+  <text x="300" y="418" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10" letter-spacing="4" fill="#4c5460">QLED</text>
+</svg>

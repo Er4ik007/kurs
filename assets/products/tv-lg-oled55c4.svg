@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="OLED-телевизор LG OLED55C4 на центральной подставке">
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b303a"/><stop offset="1" stop-color="#101318"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#07131c"/><stop offset=".55" stop-color="#0d2430"/><stop offset="1" stop-color="#081016"/>
+    </linearGradient>
+    <radialGradient id="moon" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#e9ffb8"/><stop offset=".55" stop-color="#c8ff3d" stop-opacity=".8"/><stop offset="1" stop-color="#c8ff3d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f2a33"/><stop offset="1" stop-color="#061014"/>
+    </linearGradient>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".6"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="404" rx="240" ry="22" fill="url(#sh)"/>
+  <rect x="52" y="76" width="496" height="288" rx="8" fill="url(#frame)"/>
+  <rect x="58" y="82" width="484" height="276" rx="4" fill="url(#sky)"/>
+  <circle cx="382" cy="156" r="58" fill="url(#moon)"/>
+  <circle cx="382" cy="156" r="17" fill="#e9ffb8" opacity=".9"/>
+  <path d="M58 300c70-38 120-8 176 6s96 6 150-22 114-30 158-8v82H58z" fill="url(#hill)"/>
+  <path d="M58 276c60-24 108 4 160 16s110 2 158-20 112-22 166-6" fill="none" stroke="#4fd8c8" stroke-opacity=".35" stroke-width="1.6"/>
+  <rect x="58" y="82" width="484" height="276" rx="4" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+  <path d="M300 364v22" stroke="#1a1e25" stroke-width="10"/>
+  <rect x="232" y="386" width="136" height="10" rx="5" fill="#22262e"/>
+  <circle cx="300" cy="392" r="2" fill="#8b95a5"/>
+  <rect x="58" y="352" width="484" height="6" fill="#0a0c0f"/>
+  <text x="300" y="418" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10" letter-spacing="4" fill="#4c5460">OLED evo</text>
+</svg>

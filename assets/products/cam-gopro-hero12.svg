@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Экшн-камера GoPro HERO12 Black">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a404b"/><stop offset=".5" stop-color="#22262e"/><stop offset="1" stop-color="#0f1216"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f4a63"/><stop offset=".45" stop-color="#0e1a26"/><stop offset="1" stop-color="#04080c"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2530"/><stop offset="1" stop-color="#0c1117"/>
+    </linearGradient>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="380" rx="190" ry="22" fill="url(#sh)"/>
+  <rect x="186" y="150" width="240" height="180" rx="26" fill="url(#body)"/>
+  <rect x="186" y="150" width="240" height="180" rx="26" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <circle cx="258" cy="240" r="52" fill="url(#lens)"/>
+  <circle cx="258" cy="240" r="52" fill="none" stroke="#6b7684" stroke-width="3"/>
+  <circle cx="258" cy="240" r="38" fill="none" stroke="#3b4c5c" stroke-width="1.4"/>
+  <circle cx="242" cy="222" r="12" fill="#ffffff" opacity=".14"/>
+  <circle cx="258" cy="240" r="9" fill="#05080b"/>
+  <rect x="324" y="196" width="80" height="56" rx="6" fill="url(#screen)"/>
+  <rect x="324" y="196" width="80" height="56" rx="6" fill="none" stroke="#4a5462"/>
+  <path d="M332 226h16l6-10 8 18 6-8h14" stroke="#c8ff3d" stroke-opacity=".85" stroke-width="1.6" fill="none"/>
+  <text x="364" y="282" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5" fill="#8b95a5">HERO12</text>
+  <rect x="336" y="292" width="12" height="12" rx="3" fill="#0b0d11"/>
+  <circle cx="400" cy="176" r="5" fill="#57c785"/>
+  <path d="M262 330h88v10h-88z" fill="#15181e"/>
+  <path d="M272 340v18h-8v14h26v-14h-6v-18zM322 340v18h-8v14h26v-14h-6v-18z" fill="#1d2128"/>
+  <rect x="238" y="132" width="120" height="20" rx="10" fill="#15181e"/>
+  <text x="298" y="146" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="9" letter-spacing="3" fill="#6f7888">GoPro</text>
+</svg>

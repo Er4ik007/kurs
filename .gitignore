@@ -1,0 +1,11 @@
+﻿.tmp/
+plugins/
+dsh-plugins/
+node_modules/
+_jq_test.cjs
+_jq_test.js
+_net_probe.cjs
+_net_probe2.cjs
+.tmp-resolve.js
+.DS_Store
+Thumbs.db

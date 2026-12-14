@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Компактный саундбар Sonos Beam второго поколения">
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a404c"/><stop offset=".5" stop-color="#242933"/><stop offset="1" stop-color="#12151b"/>
+    </linearGradient>
+    <pattern id="fabric" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r=".9" fill="#ffffff" opacity=".1"/>
+    </pattern>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="362" rx="230" ry="22" fill="url(#sh)"/>
+  <rect x="68" y="222" width="464" height="106" rx="26" fill="url(#bar)"/>
+  <rect x="68" y="222" width="464" height="106" rx="26" fill="url(#fabric)"/>
+  <rect x="92" y="238" width="416" height="16" rx="8" fill="#ffffff" opacity=".06"/>
+  <circle cx="300" cy="306" r="3.5" fill="#c8ff3d"/>
+  <g fill="#d6dbe3" opacity=".55">
+    <circle cx="258" cy="288" r="3"/><circle cx="300" cy="288" r="3"/><circle cx="342" cy="288" r="3"/>
+  </g>
+  <rect x="120" y="328" width="60" height="8" rx="4" fill="#0d1015"/>
+  <rect x="420" y="328" width="60" height="8" rx="4" fill="#0d1015"/>
+  <path d="M112 214h376" stroke="#ffffff" stroke-opacity=".08" stroke-width="2"/>
+</svg>

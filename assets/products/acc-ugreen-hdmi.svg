@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="Кабель UGREEN HDMI 2.1 длиной 2 метра с позолоченными коннекторами">
+  <defs>
+    <linearGradient id="plug" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4c5361"/><stop offset=".5" stop-color="#2a2f38"/><stop offset="1" stop-color="#14181e"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6dfa8"/><stop offset=".5" stop-color="#d4ac62"/><stop offset="1" stop-color="#93702f"/>
+    </linearGradient>
+    <linearGradient id="braid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3d434e"/><stop offset=".5" stop-color="#1e222a"/><stop offset="1" stop-color="#0d1015"/>
+    </linearGradient>
+    <radialGradient id="sh">
+      <stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="300" cy="372" rx="220" ry="24" fill="url(#sh)"/>
+  <path d="M128 236c86-118 172 118 258 0" fill="none" stroke="#0a0c10" stroke-width="30" stroke-linecap="round"/>
+  <path d="M128 236c86-118 172 118 258 0" fill="none" stroke="url(#braid)" stroke-width="24" stroke-linecap="round"/>
+  <path d="M128 236c86-118 172 118 258 0" fill="none" stroke="#5a6270" stroke-opacity=".35" stroke-width="2" stroke-dasharray="7 9"/>
+  <g transform="translate(58 208)">
+    <rect x="0" y="0" width="70" height="56" rx="8" fill="url(#plug)"/>
+    <rect x="70" y="10" width="26" height="36" rx="4" fill="url(#gold)"/>
+    <rect x="10" y="12" width="30" height="6" rx="3" fill="#0b0d10" opacity=".5"/>
+    <text x="35" y="46" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="8" letter-spacing="1.5" fill="#8b95a5">8K</text>
+  </g>
+  <g transform="translate(470 208) scale(-1 1)">
+    <rect x="0" y="0" width="70" height="56" rx="8" fill="url(#plug)"/>
+    <rect x="70" y="10" width="26" height="36" rx="4" fill="url(#gold)"/>
+    <rect x="10" y="12" width="30" height="6" rx="3" fill="#0b0d10" opacity=".5"/>
+    <text x="35" y="46" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="8" letter-spacing="1.5" fill="#8b95a5">8K</text>
+  </g>
+  <g transform="translate(276 348)">
+    <rect x="0" y="0" width="48" height="22" rx="11" fill="#12151a" stroke="#3a4150"/>
+    <text x="24" y="15" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#c8ff3d">2 m</text>
+  </g>
+  <path d="M300 120v-14M292 106h16" stroke="#4fd8c8" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
+</svg>

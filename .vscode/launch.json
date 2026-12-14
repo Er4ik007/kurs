@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Открыть сайт в Chrome",
+      "type": "pwa-chrome",
+      "request": "launch",
+      "url": "http://localhost:8123/index.html",
+      "webRoot": "${workspaceFolder}",
+      "preLaunchTask": "Запустить сайт (localhost:8123)"
+    },
+    {
+      "name": "Открыть сайт в Edge",
+      "type": "msedge",
+      "request": "launch",
+      "url": "http://localhost:8123/index.html",
+      "webRoot": "${workspaceFolder}",
+      "preLaunchTask": "Запустить сайт (localhost:8123)"
+    }
+  ]
+}
