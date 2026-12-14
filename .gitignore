@@ -9,3 +9,5 @@ _net_probe2.cjs
 .tmp-resolve.js
 .DS_Store
 Thumbs.db
+.vercel
+.env*
