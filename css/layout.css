@@ -1,10 +1,9 @@
+@charset "UTF-8";
 /* ============================================================
    VOLT — каркас страниц
    Верхняя панель, шапка с поиском, меню категорий, подвал
    ============================================================ */
-
 /* ---------- Верхняя панель ---------- */
-
 .topbar {
   background: var(--bg-soft);
   border-bottom: 1px solid var(--line);
@@ -66,7 +65,6 @@
 }
 
 /* ---------- Шапка ---------- */
-
 .header {
   position: sticky;
   top: 0;
@@ -127,7 +125,6 @@
 }
 
 /* Поиск в шапке */
-
 .header-search {
   display: flex;
   flex: 1;
@@ -177,7 +174,6 @@
 }
 
 /* Действия */
-
 .header__actions {
   display: flex;
   align-items: center;
@@ -270,7 +266,6 @@
 }
 
 /* Меню категорий */
-
 .catalog-nav {
   border-top: 1px solid var(--line);
   background: var(--bg);
@@ -305,7 +300,7 @@
   text-decoration: none;
 }
 
-.catalog-nav__link[aria-current="page"],
+.catalog-nav__link[aria-current=page],
 .catalog-nav__link.is-active {
   color: var(--blue);
   border-bottom-color: var(--blue);
@@ -323,7 +318,6 @@
 }
 
 /* ---------- Мобильное меню ---------- */
-
 .mobile-menu {
   position: fixed;
   inset: 0;
@@ -373,7 +367,7 @@
   color: var(--text);
 }
 
-.mobile-menu__link[aria-current="page"] {
+.mobile-menu__link[aria-current=page] {
   color: var(--blue);
 }
 
@@ -392,7 +386,6 @@
 }
 
 /* ---------- Панель поиска (мобильные) ---------- */
-
 .search-panel {
   position: fixed;
   inset: 0;
@@ -510,7 +503,6 @@
 }
 
 /* ---------- Хлебные крошки ---------- */
-
 .breadcrumbs {
   display: flex;
   flex-wrap: wrap;
@@ -535,7 +527,7 @@
   color: var(--muted-2);
 }
 
-.breadcrumbs [aria-current="page"] {
+.breadcrumbs [aria-current=page] {
   color: var(--text-2);
   max-width: 48ch;
   overflow: hidden;
@@ -544,7 +536,6 @@
 }
 
 /* ---------- Заголовок страницы ---------- */
-
 .page-head {
   padding-block: 4px 16px;
   border-bottom: 1px solid var(--line);
@@ -565,7 +556,6 @@
 }
 
 /* ---------- Подвал ---------- */
-
 .footer {
   margin-top: 36px;
   border-top: 1px solid var(--line);
@@ -686,7 +676,6 @@
 }
 
 /* ---------- Кнопка «наверх» ---------- */
-
 .to-top {
   position: fixed;
   right: 16px;

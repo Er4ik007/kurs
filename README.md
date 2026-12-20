@@ -3,8 +3,8 @@
 Учебный курсовой проект: статический сайт магазина аудио- и видеотехники (только фронтенд).
 Город — Минск, валюта — белорусский рубль, цены демонстрационные.
 
-**Стек:** HTML5, CSS3, JavaScript (ES2017+, без фреймворков), XML, SVG, DOM.
-Внешних зависимостей и CDN нет: сайт полностью работает офлайн.
+**Стек:** HTML5, CSS3, SCSS (Dart Sass), JavaScript (ES2017+, без фреймворков), XML, SVG, DOM.
+Внешних CDN нет: сайт работает офлайн. Исходники стилей лежат в `scss/` и компилируются в `css/`.
 
 ## Запуск в VS Code
 
@@ -45,7 +45,9 @@ npm start          # сервер на Node.js, без зависимостей
 # затем открыть http://localhost:8123/
 ```
 
-Требуется только Node.js 18+. Внешние пакеты не нужны — `npm install` выполнять не нужно.
+Требуется только Node.js 18+. Для запуска сайта `npm install` не нужен: сервер и проверки написаны
+на стандартной библиотеке Node.js. Пакет `sass` (devDependency) нужен только для пересборки стилей
+из `scss/` в `css/` — один раз выполнить `npm install`, затем `npm run build:scss`.
 
 Можно открыть и `index.html` двойным щелчком: тогда каталог берётся из резервной копии
 `data/fallback-catalog.js`, потому что браузер не даёт читать XML через `fetch` из `file://`.
@@ -55,11 +57,15 @@ npm start          # сервер на Node.js, без зависимостей
 | Команда | Что делает |
 |---|---|
 | `npm start` | локальный сервер на порту 8123 |
+| `npm run build:scss` | компилирует `scss/*.scss` в `css/*.css` (Dart Sass) |
+| `npm run watch:scss` | то же в режиме наблюдения за изменениями |
 | `npm run build:pages` | пересобирает шапку, подвал и скрипты на всех страницах из `index.html` |
 | `npm run sync-data` | пересобирает `data/fallback-catalog.js` после правок `data/products.xml` |
 | `npm run validate` | офлайн-валидация HTML/CSS/XML, пишет `docs/validation-report.md` |
 | `npm run check` | синтаксис JS + валидация |
 
+После правки `scss/*.scss` обязательно выполнить `npm run build:scss` — браузер подключает
+скомпилированные файлы из `css/`.
 После правки шапки или подвала в `index.html` обязательно выполнить `npm run build:pages`.
 После правки `data/products.xml` — `npm run sync-data`.
 
@@ -81,12 +87,15 @@ npm start          # сервер на Node.js, без зависимостей
 
 ```
 index.html … 404.html      страницы
-css/    tokens.css         цвета, шрифты, отступы (дизайн-токены)
-        base.css           сброс, типографика, утилиты
-        layout.css         шапка, меню, поиск, подвал
-        components.css     кнопки, карточки, формы, фильтры, модалки
-        pages.css          стили конкретных страниц
-        responsive.css     адаптивность
+scss/   _variables.scss    SCSS-переменные палитры, шкалы, отступов
+        _mixins.scss       примеси (@include)
+        tokens.scss        :root с CSS-переменными (из _variables)
+        base.scss          сброс, типографика, утилиты
+        layout.scss        шапка, меню, поиск, подвал
+        components.scss    кнопки, карточки, формы, фильтры, модалки
+        pages.scss         стили конкретных страниц
+        responsive.scss    адаптивность
+css/    tokens.css … responsive.css   результат компиляции SCSS (подключаются страницами)
 js/     data.js            загрузка и разбор products.xml (DOMParser)
         ui.js              карточки, тосты, модалки, поиск, меню
         cart.js            корзина, избранное, промокоды, оформление заказа

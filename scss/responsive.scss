@@ -1,0 +1,307 @@
+/* ============================================================
+   VOLT — адаптивность
+   Диапазоны: 1280+, 1024–1279, 900–1023, 600–899, <600
+   ============================================================ */
+
+@media (max-width: 1180px) {
+  .catalog-nav__link {
+    padding-inline: 8px;
+    font-size: var(--fs-sm);
+  }
+
+  .header-search {
+    max-width: 420px;
+  }
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --header-h: 96px;
+  }
+
+  .topbar__nav {
+    gap: 10px;
+  }
+
+  .topbar__nav a:nth-child(n + 3) {
+    display: none;
+  }
+
+  .header__main {
+    gap: 12px;
+  }
+
+  .catalog-nav {
+    display: none;
+  }
+
+  .header__burger {
+    display: grid;
+  }
+
+  .header__search-toggle {
+    display: grid;
+  }
+
+  .header-search {
+    display: none;
+  }
+
+  .header__actions {
+    margin-left: auto;
+  }
+
+  .logo__word {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 899px) {
+  .topbar__schedule {
+    display: none;
+  }
+
+  .footer__top {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer__brand {
+    grid-column: 1 / -1;
+  }
+
+  .page-title {
+    font-size: 24px;
+  }
+
+  .hero__title {
+    font-size: 24px;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .p-card__media {
+    height: 140px;
+  }
+
+  .gallery__main {
+    height: 300px;
+  }
+
+  .section {
+    padding-block: 20px;
+  }
+
+  .usplist {
+    gap: 4px 12px;
+  }
+}
+
+@media (max-width: 599px) {
+  :root {
+    --header-h: 56px;
+    --gutter: 12px;
+  }
+
+  .topbar {
+    display: none;
+  }
+
+  .header__main {
+    min-height: 56px;
+  }
+
+  .header__actions {
+    gap: 2px;
+  }
+
+  .header-action {
+    min-width: 44px;
+    height: 40px;
+    padding-inline: 4px;
+  }
+
+  .header-action span:not(.header-action__count) {
+    display: none;
+  }
+
+  .header-action__count {
+    right: 4px;
+  }
+
+  .logo__sub {
+    display: none;
+  }
+
+  .logo__word {
+    font-size: 18px;
+  }
+
+  .logo__mark {
+    width: 26px;
+    height: 26px;
+  }
+
+  .logo__mark svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .products-grid {
+    gap: 8px;
+  }
+
+  .p-card__media {
+    height: 124px;
+    padding: 8px;
+  }
+
+  .p-card__body {
+    padding: 8px;
+  }
+
+  .p-card__name {
+    font-size: var(--fs-base);
+  }
+
+  .p-card__specs {
+    display: none;
+  }
+
+  .price__value {
+    font-size: 15px;
+  }
+
+  .p-card__buy {
+    height: 30px;
+    font-size: var(--fs-base);
+    padding-inline: 6px;
+  }
+
+  .hero {
+    padding-block: 14px;
+  }
+
+  .hero__title {
+    font-size: 21px;
+  }
+
+  .hero__lead {
+    font-size: var(--fs-base);
+  }
+
+  .hero__facts {
+    padding: 10px;
+  }
+
+  .section-head {
+    margin-bottom: 12px;
+  }
+
+  .section-title {
+    font-size: 17px;
+  }
+
+  .cat-grid {
+    gap: 6px;
+  }
+
+  .cat-card {
+    padding: 8px;
+  }
+
+  .cat-card__icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .brands {
+    gap: 4px;
+  }
+
+  .brand-mark {
+    padding: 4px 8px;
+    font-size: var(--fs-sm);
+  }
+
+  .footer__top {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding-block: 16px;
+  }
+
+  .footer__bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .toast-stack {
+    right: 8px;
+    left: 8px;
+    bottom: 8px;
+    width: auto;
+  }
+
+  .to-top {
+    right: 8px;
+    bottom: 8px;
+  }
+
+  .page-lead {
+    font-size: var(--fs-base);
+  }
+
+  .product__title {
+    font-size: 19px;
+  }
+
+  .price-block .price__value {
+    font-size: 22px;
+  }
+
+  .product__buy {
+    flex-basis: 100%;
+  }
+
+  .product__actions .qty {
+    flex: 1;
+    justify-content: space-between;
+  }
+
+  .gallery__main {
+    height: 240px;
+  }
+
+  .form-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .form-actions .btn {
+    width: 100%;
+  }
+
+  .toolbar__right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .search-inline {
+    max-width: none;
+  }
+
+  .notfound {
+    padding-block: 24px;
+  }
+
+  .notfound__code {
+    font-size: 44px;
+  }
+}
+
+@media (max-width: 360px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+}

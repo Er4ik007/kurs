@@ -1,0 +1,83 @@
+/* ============================================================
+   VOLT — токены дизайн-системы
+   Светлая утилитарная тема: белый фон, тонкие границы,
+   небольшие радиусы, синий акцент. Без градиентов и свечений.
+   Исходник SCSS: значения берутся из _variables.scss,
+   на выходе получаются CSS-переменные в :root.
+   ============================================================ */
+
+@use 'variables' as v;
+
+:root {
+  color-scheme: light;
+
+  /* --- Поверхности --- */
+  --bg: #{v.$bg};
+  --bg-soft: #{v.$bg-soft};
+  --bg-soft-2: #{v.$bg-soft-2};
+  --surface: #{v.$surface};
+  --surface-hover: #{v.$surface-hover};
+  --overlay: #{v.$overlay};
+
+  /* --- Границы --- */
+  --line: #{v.$line};
+  --line-2: #{v.$line-2};
+  --line-3: #{v.$line-3};
+
+  /* --- Текст --- */
+  --text: #{v.$text};
+  --text-2: #{v.$text-2};
+  --muted: #{v.$muted};
+  --muted-2: #{v.$muted-2};
+
+  /* --- Акценты --- */
+  --blue: #{v.$blue};
+  --blue-hover: #{v.$blue-hover};
+  --blue-soft: #{v.$blue-soft};
+  --red: #{v.$red};
+  --red-soft: #{v.$red-soft};
+  --green: #{v.$green};
+  --green-soft: #{v.$green-soft};
+  --orange: #{v.$orange};
+  --orange-soft: #{v.$orange-soft};
+
+  /* --- Типографика --- */
+  --font: "Segoe UI", Tahoma, system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-num: "Segoe UI", Tahoma, system-ui, sans-serif;
+
+  --fs-xs: #{v.$fs-xs};
+  --fs-sm: #{v.$fs-sm};
+  --fs-base: #{v.$fs-base};
+  --fs-md: #{v.$fs-md};
+  --fs-lg: #{v.$fs-lg};
+  --fs-xl: #{v.$fs-xl};
+  --fs-2xl: #{v.$fs-2xl};
+  --fs-3xl: #{v.$fs-3xl};
+
+  --lh-tight: #{v.$lh-tight};
+  --lh-normal: #{v.$lh-normal};
+  --lh-relaxed: #{v.$lh-relaxed};
+
+  /* --- Сетка --- */
+  --container: #{v.$container};
+  --gutter: #{v.$gutter};
+  --gap-xs: #{v.$gap-xs};
+  --gap-sm: #{v.$gap-sm};
+  --gap: #{v.$gap};
+  --gap-md: #{v.$gap-md};
+  --gap-lg: #{v.$gap-lg};
+  --gap-xl: #{v.$gap-xl};
+  --section-y: #{v.$section-y};
+  --header-h: #{v.$header-h};
+
+  /* --- Радиусы --- */
+  --r-sm: #{v.$r-sm};
+  --r-md: #{v.$r-md};
+
+  /* --- Тени --- */
+  --shadow-pop: #{v.$shadow-pop};
+  --shadow-card-hover: #{v.$shadow-card-hover};
+
+  /* --- Переходы --- */
+  --t-fast: #{v.$t-fast};
+}

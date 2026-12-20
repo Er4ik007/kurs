@@ -1,7 +1,7 @@
+@charset "UTF-8";
 /* ============================================================
    VOLT — базовые стили: сброс, типографика, утилиты
    ============================================================ */
-
 *,
 *::before,
 *::after {
@@ -121,7 +121,6 @@ table {
 }
 
 /* ---------- Контейнер и секции ---------- */
-
 .container {
   width: 100%;
   max-width: calc(var(--container) + var(--gutter) * 2);
@@ -189,7 +188,6 @@ table {
 }
 
 /* ---------- Служебное ---------- */
-
 .eyebrow {
   display: block;
   font-size: var(--fs-sm);
@@ -253,7 +251,6 @@ table {
 }
 
 /* ---------- Сетки ---------- */
-
 .grid {
   display: grid;
   gap: var(--gap-md);
@@ -272,7 +269,6 @@ table {
 }
 
 /* ---------- Появление при прокрутке: без анимации ---------- */
-
 .reveal {
   opacity: 1;
 }
@@ -281,7 +277,6 @@ table {
   html {
     scroll-behavior: auto;
   }
-
   *,
   *::before,
   *::after {
@@ -290,7 +285,6 @@ table {
     transition-duration: 0.001ms !important;
   }
 }
-
 @media print {
   .header,
   .footer,
@@ -299,7 +293,6 @@ table {
   .to-top {
     display: none !important;
   }
-
   body {
     background: #fff;
     color: #000;

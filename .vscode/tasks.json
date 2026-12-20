@@ -29,6 +29,13 @@
       }
     },
     {
+      "label": "Собрать стили (SCSS → CSS)",
+      "detail": "Компилирует scss/*.scss в css/*.css (Dart Sass)",
+      "type": "shell",
+      "command": "npm run build:scss",
+      "problemMatcher": []
+    },
+    {
       "label": "Пересобрать шапку и подвал",
       "detail": "Переносит header/footer/скрипты из index.html на остальные страницы",
       "type": "shell",

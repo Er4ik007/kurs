@@ -1,9 +1,8 @@
+@charset "UTF-8";
 /* ============================================================
    VOLT — стили страниц
    ============================================================ */
-
 /* ================= Главная ================= */
-
 .hero {
   padding-block: 20px;
   background: var(--bg-soft);
@@ -78,7 +77,6 @@
 }
 
 /* Строка преимуществ под шапкой */
-
 .usplist {
   display: flex;
   flex-wrap: wrap;
@@ -102,7 +100,6 @@
 }
 
 /* Бренды */
-
 .brands {
   display: flex;
   flex-wrap: wrap;
@@ -133,7 +130,6 @@
 }
 
 /* ================= Каталог ================= */
-
 .catalog-layout {
   display: grid;
   grid-template-columns: 220px minmax(0, 1fr);
@@ -177,7 +173,6 @@
 }
 
 /* ================= Карточка товара ================= */
-
 .product {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -354,7 +349,6 @@
 }
 
 /* Характеристики */
-
 .specs {
   display: grid;
   gap: 16px;
@@ -421,7 +415,6 @@
 }
 
 /* Отзывы */
-
 .review-list {
   display: grid;
   gap: 8px;
@@ -455,7 +448,6 @@
 }
 
 /* ================= Корзина ================= */
-
 .cart-layout {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 300px;
@@ -552,7 +544,6 @@
 }
 
 /* Сводка */
-
 .summary {
   position: sticky;
   top: calc(var(--header-h) + 12px);
@@ -630,7 +621,6 @@
 }
 
 /* Оформление заказа */
-
 .checkout {
   margin-top: 24px;
   padding-top: 20px;
@@ -775,7 +765,6 @@
 }
 
 /* ================= Контентные страницы ================= */
-
 .about-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
@@ -848,7 +837,7 @@
 .timeline__item::before {
   content: "";
   position: absolute;
-  left: calc(-16px - 4px);
+  left: -20px;
   top: 5px;
   width: 7px;
   height: 7px;
@@ -950,7 +939,6 @@
 }
 
 /* Контакты */
-
 .contacts-layout {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
@@ -1044,7 +1032,6 @@
 }
 
 /* ================= 404 ================= */
-
 .notfound {
   display: grid;
   justify-items: start;
@@ -1086,7 +1073,6 @@
 }
 
 /* ================= Избранное ================= */
-
 .fav-toolbar {
   display: flex;
   align-items: center;
@@ -1107,134 +1093,104 @@
 }
 
 /* ================= Адаптив ================= */
-
 @media (max-width: 1080px) {
   .hero__grid {
     grid-template-columns: 1fr;
   }
-
   .catalog-layout {
     grid-template-columns: 1fr;
   }
-
   .filters {
     position: static;
     display: none;
   }
-
   .filters.is-open {
     display: grid;
   }
-
   .filters__toggle {
     display: inline-flex;
   }
-
   .product {
     grid-template-columns: 1fr;
   }
-
   .product__gallery {
     position: static;
   }
-
   .cart-layout,
   .checkout-layout {
     grid-template-columns: 1fr;
   }
-
   .summary {
     position: static;
   }
-
   .about-grid,
   .contacts-layout {
     grid-template-columns: 1fr;
   }
-
   .cat-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
-
 @media (max-width: 860px) {
   .values,
   .delivery-grid,
   .features {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
   .subscribe {
     grid-template-columns: 1fr;
   }
-
   .form-grid {
     grid-template-columns: 1fr;
   }
-
   .product__meta {
     grid-template-columns: 1fr;
   }
-
   .steps {
     flex-direction: column;
   }
-
   .step {
     border-right: 0;
     border-bottom: 1px solid var(--line);
   }
-
   .step:last-child {
     border-bottom: 0;
   }
 }
-
 @media (max-width: 560px) {
   .cat-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
   .values,
   .delivery-grid,
   .features {
     grid-template-columns: 1fr;
   }
-
   .cart-item {
     grid-template-columns: 64px minmax(0, 1fr) auto;
-    grid-template-areas:
-      "media info remove"
-      "media qty price";
+    grid-template-areas: "media info remove" "media qty price";
     row-gap: 6px;
   }
-
   .cart-item__media {
     grid-area: media;
     width: 64px;
     height: 54px;
   }
-
   .cart-item__info {
     grid-area: info;
   }
-
   .cart-item__qty {
     grid-area: qty;
   }
-
   .cart-item__price {
     grid-area: price;
   }
-
   .cart-item__remove {
     grid-area: remove;
   }
-
   .subscribe__form {
     flex-direction: column;
   }
-
   .subscribe__form .btn {
     width: 100%;
   }
